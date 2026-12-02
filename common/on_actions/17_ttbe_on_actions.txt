@@ -1,0 +1,11 @@
+ on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				limit = { BUL_is_balkan_nation = yes }
+
+				add_to_array = { global.is_balkan_nation = THIS }
+			}
+		}
+	}
+}

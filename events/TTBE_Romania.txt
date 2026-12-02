@@ -1,0 +1,91 @@
+###########################
+# Lynx Romanian Events
+###########################
+
+add_namespace = BA_romania_flavour
+add_namespace = BA_romania_news
+
+# The 1940 Vrancea Earthquake
+country_event = {
+	id = BA_romania_flavour.26
+	title = BA_romania_flavour.26.t
+	desc = BA_romania_flavour.26.d
+	picture = GFX_report_event_vrancea_earthquake
+
+	fire_only_once = yes
+	hidden = no
+
+	trigger = {
+		controls_state = 46 # Muntenia
+		date > 1940.11.10
+	}
+
+	mean_time_to_happen = { 
+		days = 2 
+	}
+
+	option = {
+		name = BA_romania_flavour.26.a
+		ai_chance = {
+			base = 100
+		}
+
+		add_stability = -0.05
+		add_manpower = -1000
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.03
+		}		
+		custom_effect_tooltip = generic_skip_one_line_tt
+		if = {
+			limit = { controls_state = 46 }	#Bucharest
+			46 = {
+				damage_building = {
+					type = infrastructure
+					damage = 2.0
+				}
+				damage_building = {
+					type = industrial_complex
+					damage = 1.0
+				}
+			}
+		}
+
+		if = {
+			limit = { controls_state = 79 } # Moldova
+			79 = {
+				damage_building = {
+					type = infrastructure
+					damage = 1.0
+				}
+			}
+		}
+		custom_effect_tooltip = generic_skip_one_line_tt
+		add_timed_idea = {
+			idea = ROM_vrancea_earthquake_relief
+			days = 120
+		}
+		hidden_effect = {
+			news_event = { 
+				id = BA_romania_news.3 
+				days = 3
+				random_days = 5
+			}			
+		}
+	}
+}
+
+#The Romanian 1940 Earthquake
+news_event = {
+	id = BA_romania_news.3
+	title = BA_romania_news.3.t
+	desc = BA_romania_news.3.d
+	picture = GFX_news_event_vrancea_earthquake
+	
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = BA_romania_news.3.a
+	}
+}

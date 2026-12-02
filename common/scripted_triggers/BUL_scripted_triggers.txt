@@ -103,3 +103,17 @@ BUL_is_macedonian_state = {
 		state = 184
 	}
 }
+
+BUL_is_balkan_nation = {
+	custom_trigger_tooltip = {
+		tooltip = BUL_is_balkan_nation_tt
+		OR = {
+			state_originally_from_BUL = yes
+			state_originally_from_GRE = yes
+			state_originally_from_YUG = yes
+			state_originally_from_ALB = yes
+			state_originally_from_ROM = yes
+			state_originally_from_TUR = yes
+		}
+	}
+}
