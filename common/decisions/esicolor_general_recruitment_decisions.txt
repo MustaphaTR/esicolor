@@ -1,46 +1,4 @@
 esicolor_general_recruitment = {
-	#foreign_generals_named_only = {
-	#	allowed = {
-	#		always = yes
-	#	}
-	#	visible = {
-	#		NOT = { has_country_flag = foreign_generals_named_only }
-	#	}
-	#	complete_effect = {
-	#		set_country_flag = foreign_generals_named_only
-	#		clr_country_flag = foreign_generals_named_prioritised
-	#		clr_country_flag = foreign_generals_no_priority
-	#	}
-	#}
-
-	#foreign_generals_named_prioritised = {
-	#	allowed = {
-	#		always = yes
-	#	}
-	#	visible = {
-	#		NOT = { has_country_flag = foreign_generals_named_prioritised }
-	#	}
-	#	complete_effect = {
-	#		clr_country_flag = foreign_generals_named_only
-	#		set_country_flag = foreign_generals_named_prioritised
-	#		clr_country_flag = foreign_generals_no_priority
-	#	}
-	#}
-
-	#foreign_generals_no_priority = {
-	#	allowed = {
-	#		always = yes
-	#	}
-	#	visible = {
-	#		NOT = { has_country_flag = foreign_generals_no_priority }
-	#	}
-	#	complete_effect = {
-	#		clr_country_flag = foreign_generals_named_only
-	#		clr_country_flag = foreign_generals_named_prioritised
-	#		set_country_flag = foreign_generals_no_priority
-	#	}
-	#}
-
 	recruit_local_marshal = {
 		icon = generic_army_support
 
@@ -164,7 +122,7 @@ esicolor_general_recruitment = {
 							set_variable = { last_marshal_logistics = PREV.logistics_level }
 						}
 						set_nationality = ROOT
-						esicolor_unit_leader_stats_tt = yes
+						esi_unit_leader_stats_tt = yes
 						unit_leader_event = { id = esicolor_leader.1 }
 					}
 				}
@@ -300,7 +258,7 @@ esicolor_general_recruitment = {
 							set_variable = { last_general_logistics = PREV.logistics_level }
 						}
 						set_nationality = ROOT
-						esicolor_unit_leader_stats_tt = yes
+						esi_unit_leader_stats_tt = yes
 						unit_leader_event = { id = esicolor_leader.2 }
 					}
 				}
@@ -434,7 +392,7 @@ esicolor_general_recruitment = {
 							set_variable = { last_admiral_coordination = PREV.coordination_level }
 						}
 						set_nationality = ROOT
-						esicolor_unit_leader_stats_tt = yes
+						esi_unit_leader_stats_tt = yes
 						unit_leader_event = { id = esicolor_leader.3 }
 					}
 				}
