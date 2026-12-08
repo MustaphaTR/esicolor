@@ -3674,6 +3674,10 @@ defined_text = {
 defined_text = {
 	name = GetIdeologyDef_FUG_ESTFIN
 	text = {
+		trigger = { has_country_leader = { character = JBT_prince_wolfgang_von_hesse ruling_only = yes } }
+		localization_key = FUG_ESTFIN_MONARCHIST_neutrality_DEF
+	}
+	text = {
 		trigger = { has_government = neutrality }
 		localization_key = FUG_ESTFIN_neutrality_DEF
 	}

@@ -1,57 +1,4 @@
 esicolor_formables = {
-	#highlight_required_states = {
-	#	allowed = {
-	#		always = yes
-	#	}
-	#	visible = {
-	#		has_country_flag = formables_highlight_affected
-	#		NOT = { has_country_flag = formed_EAR_UNITED }
-	#	}
-	#	complete_effect = {
-	#		clr_global_flag = formables_highlight_affected
-	#	}
-	#}
-
-	#highlight_affected_states = {
-	#	allowed = {
-	#		always = yes
-	#	}
-	#	visible = {
-	#		NOT = { has_global_flag = formables_visual }
-	#		NOT = { has_country_flag = formables_highlight_affected }
-	#		NOT = { has_country_flag = formed_EAR_UNITED }
-	#	}
-	#	complete_effect = {
-	#		set_global_flag = formables_highlight_affected
-	#	}
-	#}
-
-	#enable_formable_colors = {
-	#	allowed = {
-	#		always = yes
-	#	}
-	#	visible = {
-	#		has_global_flag = formables_colors_disabled
-	#	}
-	#	complete_effect = {
-	#		clr_global_flag = formables_colors_disabled
-	#		enable_formable_colors_effect = yes
-	#	}
-	#}
-
-	#disable_formable_colors = {
-	#	allowed = {
-	#		always = yes
-	#	}
-	#	visible = {
-	#		NOT = { has_global_flag = formables_colors_enabled }
-	#	}
-	#	complete_effect = {
-	#		set_global_flag = formables_colors_enabled
-	#		disable_formable_colors_effect = yes
-	#	}
-	#}
-
 	form_slovenia = {
 		icon = generic_form_nation
 		allowed = {
@@ -11212,7 +11159,15 @@ esicolor_formables = {
 				}
 			}
 
-			set_cosmetic_tag = FUG_ESTFIN
+			if = {
+				limit = { has_country_leader = { character = JBT_prince_wolfgang_von_hesse ruling_only = yes } }
+
+				set_cosmetic_tag = FUG_ESTFIN_MONARCHIST
+
+				else = {
+					set_cosmetic_tag = FUG_ESTFIN
+				}
+			}
 
 			hidden_effect = {
 				every_state = {
