@@ -21,9 +21,30 @@ set_politics = {
 }
 
 recruit_character = IAI_per_albin_hansson
+recruit_character = IAI_ba_popular_figurehead
+set_country_flag = has_custom_popular_figurehead
+random_character = { limit = { is_character = IAI_ba_popular_figurehead } 141 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = IAI_bi_smooth_talking_charmer
+set_country_flag = has_custom_smooth_talking_charmer
+random_character = { limit = { is_character = IAI_bi_smooth_talking_charmer } 141 = { add_to_array = { state_advisors = PREV } } }
 recruit_character = IAI_bj_financial_expert
 set_country_flag = has_custom_financial_expert
 random_character = { limit = { is_character = IAI_bj_financial_expert } 141 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = IAI_bn_war_industrialist
+set_country_flag = has_custom_war_industrialist
+random_character = { limit = { is_character = IAI_bn_war_industrialist } 141 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = IAI_bz_interventionist_firebrand
+random_character = { limit = { is_character = IAI_bz_interventionist_firebrand } 141 = { add_to_array = { state_advisors = PREV } } }
+if = {
+	limit = { has_dlc = "La Resistance" }
+
+	recruit_character = IAI_db_code_breaker
+	set_country_flag = has_custom_code_breaker
+	random_character = { limit = { is_character = IAI_db_code_breaker } 141 = { add_to_array = { state_advisors = PREV } } }
+}
+recruit_character = IAI_d_army_chief_drill
+set_country_flag = has_custom_army_chief_drill
+random_character = { limit = { is_character = IAI_d_army_chief_drill } 141 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {
 	can_generate_female_aces = yes

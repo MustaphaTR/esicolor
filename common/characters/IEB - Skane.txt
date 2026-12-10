@@ -1,9 +1,7 @@
 ﻿characters={
-	IEB_axel_pehrssonbramstorp = {
-		instance = {
-			allowed = {
-				has_dlc = "Arms Against Tyranny"
-			}
+	IEB_axel_pehrssonbramstorp={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
 			name=SWE_axel_pehrssonbramstorp
 			portraits={
 				civilian={
@@ -11,28 +9,194 @@
 					small=GFX_portrait_SWE_axel_pehrsson_bramstorp_small
 				}
 			}
+
 			country_leader={
-				traits = { SWE_support_party_in_power SWE_rearnament_proponent }
+				traits={ SWE_support_party_in_power SWE_rearnament_proponent }
 				ideology=liberalism
-				expire="1965.1.1.1"
-				id=-1
 			}
 		}
-		instance = {
-			allowed = {
-				NOT = { has_dlc = "Arms Against Tyranny" }
-			}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
 			name=SWE_axel_pehrssonbramstorp
+			portraits={ civilian={ large=GFX_Portrait_Europe_Generic_2 } }
+
+			country_leader={
+				traits={ SWE_support_party_in_power SWE_rearnament_proponent }
+				ideology=liberalism
+			}
+		}
+	}
+
+	#Advisors
+	IEB_bm_suffragette={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_ebba_palmstierna
+			portraits={ civilian={ small=GFX_portrait_SWE_ebba_palmstierna_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IEB_bm_suffragette
+				traits={ SWE_suffragette }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						138={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=1 }
+			}
+			gender=female
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_ebba_palmstierna
+			portraits={ civilian={ small=GFX_idea_generic_political_advisor_female_europe } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IEB_bm_suffragette
+				traits={ SWE_suffragette }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						138={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=1 }
+			}
+			gender=female
+		}
+	}
+	IEB_a_military_theorist={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_helge_jung
 			portraits={
-				civilian={
-					large = "GFX_Portrait_Europe_Generic_2"
+				army={
+					large=GFX_portrait_SWE_helge_jung
+					small=GFX_portrait_SWE_helge_jung_small
 				}
 			}
-			country_leader={
-				traits = { SWE_support_party_in_power SWE_rearnament_proponent }
-				ideology=liberalism
-				expire="1965.1.1.1"
-				id=-1
+
+			advisor={
+				slot=theorist
+				idea_token=IEB_a_military_theorist
+				ledger=army
+				cost=100
+				traits={ military_theorist }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						138={ is_core_of=ROOT }
+					}
+				}
+			}
+			advisor={
+				slot=high_command
+				idea_token=IEB_ba_army_entrenchment
+				ledger=army
+				cost=100
+				traits={ army_entrenchment_2 }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						138={ is_core_of=ROOT }
+					}
+				}
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_helge_jung
+			portraits={ army={ small=GFX_idea_generic_army_europe_6 } }
+
+			advisor={
+				slot=theorist
+				idea_token=IEB_a_military_theorist
+				ledger=army
+				cost=100
+				traits={ military_theorist }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						138={ is_core_of=ROOT }
+					}
+				}
+			}
+			advisor={
+				slot=high_command
+				idea_token=IEB_ba_army_entrenchment
+				ledger=army
+				cost=100
+				traits={ army_entrenchment_2 }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						138={ is_core_of=ROOT }
+					}
+				}
+			}
+		}
+	}
+	IEB_b_army_chief_defensive={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_per_sylvan
+			portraits={
+				army={
+					large=GFX_portrait_SWE_per_sylvan
+					small=GFX_portrait_SWE_per_sylvan_small
+				}
+			}
+
+			advisor={
+				slot=army_chief
+				idea_token=IEB_b_army_chief_defensive
+				cost=50
+				traits={ army_chief_defensive_1 }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						138={ is_core_of=ROOT }
+					}
+				}
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_per_sylvan
+			portraits={ army={ small=GFX_portrait_europe_generic_8_small } }
+
+			advisor={
+				slot=army_chief
+				idea_token=IEB_b_army_chief_defensive
+				cost=50
+				traits={ army_chief_defensive_1 }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						138={ is_core_of=ROOT }
+					}
+				}
 			}
 		}
 	}

@@ -8,8 +8,8 @@ set_technology = {
 
 set_convoys = 5
 set_popularities = {
-	democratic = 30
-	fascism = 5
+	democratic = 25
+	fascism = 10
 	communism = 55
 	neutrality = 10
 }
@@ -21,6 +21,9 @@ set_politics = {
 }
 
 recruit_character = OEB_karl_kilbom
+recruit_character = OEB_bi_smooth_talking_charmer
+set_country_flag = has_custom_smooth_talking_charmer
+random_character = { limit = { is_character = OEB_bi_smooth_talking_charmer } 38 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {
 	can_generate_female_aces = yes

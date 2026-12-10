@@ -11757,6 +11757,35 @@ adjust_named_advisor_traits = {
 			}
 		}
 	}
+	38 = {
+		for_each_scope_loop = {
+			array = state_advisors
+			if = { # Ture Nerman
+				limit = { has_trait = communist_revolutionary }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = communist_revolutionary
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = socialist_writer
+				}
+			}
+			if = { # Nils Flyg
+				limit = { has_trait = smooth_talking_charmer }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = smooth_talking_charmer
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = anti_stalinist_marxist
+				}
+			}
+		}
+	}
 	43 = {
 		for_each_scope_loop = {
 			array = state_advisors
@@ -12294,6 +12323,64 @@ adjust_named_advisor_traits = {
 				add_trait = {
 					slot = political_advisor
 					trait = hierarch_minister_of_foreign_affairs_no_bop
+				}
+			}
+		}
+	}
+	139 = {
+		for_each_scope_loop = {
+			array = state_advisors
+			if = { # Konrad Hallgren
+				limit = { has_trait = backroom_backstabber }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = backroom_backstabber
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = munckska_karens_member
+				}
+			}
+		}
+	}
+	141 = {
+		for_each_scope_loop = {
+			array = state_advisors
+			if = { # Östen Undén
+				limit = { has_trait = popular_figurehead }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = popular_figurehead
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = popular_figurehead3
+				}
+			}
+			if = { # Herman Eriksson
+				limit = { has_trait = smooth_talking_charmer }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = smooth_talking_charmer
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = SWE_minister_of_trade
+				}
+			}
+			if = { # Per Edvin Sköld
+				limit = { has_trait = war_industrialist }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = war_industrialist
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = SWE_minister_of_defense
 				}
 			}
 		}
@@ -13217,6 +13304,23 @@ adjust_named_advisor_traits = {
 			}
 		}
 	}
+	913 = {
+		for_each_scope_loop = {
+			array = state_advisors
+			if = { # Hugo Sillén
+				limit = { has_trait = backroom_backstabber }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = backroom_backstabber
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = staunch_stalinist
+				}
+			}
+		}
+	}
 	921 = {
 		for_each_scope_loop = {
 			array = state_advisors
@@ -13679,6 +13783,8 @@ retire_custom_named_advisors = {
 	random_country = { limit = { has_character = OLB_ba_anti_fascist_agent } retire_character = OLB_ba_anti_fascist_agent } # Hans Oster
 	random_country = { limit = { has_character = OFS_bn_socialist_firebrand_union_women } retire_character = OFS_bn_socialist_firebrand_union_women } # Bozena Machacova-Dostalova
 	random_country = { limit = { has_character = IOO_be_progressive_doctor } retire_character = IOO_be_progressive_doctor } # Olaf J Thorlacius
+	random_country = { limit = { has_character = IEB_bm_suffragette } retire_character = IEB_bm_suffragette } # Ebba Margareta Palmstierna
+	random_country = { limit = { has_character = IAI_bz_interventionist_firebrand } retire_character = IAI_bz_interventionist_firebrand } # Richard Sandler
 	random_country = { limit = { has_character = IYI_bb_veteran_anti_bolshevik } retire_character = IYI_bb_veteran_anti_bolshevik } # Viktor Puskar
 	random_country = { limit = { has_character = ZBZ_br_nakajima_president } retire_character = ZBZ_br_nakajima_president } # Chikuhei Nakajima
 	if = {

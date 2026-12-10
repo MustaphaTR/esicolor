@@ -1,0 +1,75 @@
+characters={
+	YIE_sven_linderot={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_sven_linderot
+			portraits={
+				civilian={
+					large=GFX_portrait_SWE_sven_linderot
+					small=GFX_portrait_SWE_sven_linderot_small
+				}
+			}
+
+			country_leader={
+				traits={ SWE_committee_against_the_finnish_white_terror }
+				ideology=stalinism
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_sven_linderot
+			portraits={ civilian={ large=GFX_portrait_europe_generic_4 } }
+
+			country_leader={
+				traits={ SWE_committee_against_the_finnish_white_terror }
+				ideology=stalinism
+			}
+		}
+	}
+
+	#Advisors
+	YIE_be_backroom_backstabber={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_hugo_silen
+			portraits={ civilian={ small=GFX_portrait_SWE_hugo_silen_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=YIE_be_backroom_backstabber
+				traits={ backroom_backstabber }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						913={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=5 }
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_hugo_silen
+			portraits={ civilian={ small=GFX_idea_generic_political_advisor_europe_4 } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=YIE_be_backroom_backstabber
+				traits={ backroom_backstabber }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						913={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=5 }
+			}
+		}
+	}
+}

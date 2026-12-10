@@ -1,37 +1,69 @@
 ﻿characters={
-	IEY_sven_olov_lindholm = {
-		instance = {
-			allowed = {
-				has_dlc = "Arms Against Tyranny"
-			}
+	IEY_sven_olov_lindholm={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
 			name=SWE_sven_olov_lindholm
-			portraits={
-				civilian={
-					large="GFX_portrait_SWE_sven_olav_lindholm"
-				}
-			}
+			portraits={ civilian={ large=GFX_portrait_SWE_sven_olav_lindholm } }
+
 			country_leader={
-				traits = { anti_democrat }
+				traits={ anti_democrat }
 				ideology=nazism
-				expire="1965.1.1.1"
-				id=-1
 			}
 		}
-		instance = {
-			allowed = {
-				NOT = { has_dlc = "Arms Against Tyranny" }
-			}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
 			name=SWE_sven_olov_lindholm
-			portraits={
-				civilian={
-					large = "GFX_Portrait_Germany_Generic_3"
-				}
-			}
+			portraits={ civilian={ large=GFX_Portrait_Germany_Generic_3 } }
+
 			country_leader={
-				traits = { anti_democrat }
+				traits={ anti_democrat }
 				ideology=nazism
-				expire="1965.1.1.1"
-				id=-1
+			}
+		}
+	}
+
+	#Advisors
+	IEY_be_backroom_backstabber={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_konrad_hallgren
+			portraits={ civilian={ small=GFX_portrait_SWE_konrad_hallgren_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IEY_be_backroom_backstabber
+				traits={ backroom_backstabber }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						139={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=5 }
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_konrad_hallgren
+			portraits={ civilian={ small=GFX_idea_generic_army_europe_4 } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IEY_be_backroom_backstabber
+				traits={ backroom_backstabber }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						139={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=5 }
 			}
 		}
 	}

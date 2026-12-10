@@ -10,6 +10,112 @@
 	}
 
 	#Advisors
+	IAI_ba_popular_figurehead={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_osten_unden
+			portraits={ civilian={ small=GFX_portrait_SWE_osten_unden } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAI_ba_popular_figurehead
+				traits={ popular_figurehead }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={
+					factor=1
+
+					modifier={
+						has_stability > 0.35
+						has_stability < 0.5
+
+						add=9
+					}
+				}
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_osten_unden
+			portraits={ civilian={ small=GFX_idea_generic_political_advisor_europe_2 } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAI_ba_popular_figurehead
+				traits={ popular_figurehead }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={
+					factor=1
+
+					modifier={
+						has_stability > 0.35
+						has_stability < 0.5
+
+						add=9
+					}
+				}
+			}
+		}
+	}
+	IAI_bi_smooth_talking_charmer={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_herman_eriksson
+			portraits={ civilian={ small=GFX_portrait_portrait_SWE_herman_eriksson_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAI_bi_smooth_talking_charmer
+				traits={ smooth_talking_charmer }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=1 }
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_herman_eriksson
+			portraits={ civilian={ small=GFX_portrait_europe_generic_democratic_3_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAI_bi_smooth_talking_charmer
+				traits={ smooth_talking_charmer }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=1 }
+			}
+		}
+	}
 	IAI_bj_financial_expert={
 		instance={
 			allowed={ has_dlc="Arms Against Tyranny" }
@@ -56,6 +162,199 @@
 				}
 
 				ai_will_do={ factor=1 }
+			}
+		}
+	}
+	IAI_bn_war_industrialist={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_per_edvin_skold
+			portraits={ civilian={ small=GFX_portrait_SWE_per_edvin_skold_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAI_bn_war_industrialist
+				traits={ war_industrialist }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=1 }
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_per_edvin_skold
+			portraits={ civilian={ small=GFX_Portrait_Europe_Generic_3_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAI_bn_war_industrialist
+				traits={ war_industrialist }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=1 }
+			}
+		}
+	}
+	IAI_bz_interventionist_firebrand={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_rickard_sandler
+			portraits={ civilian={ small=GFX_portrait_SWE_rickard_sandler_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAI_bz_interventionist_firebrand
+				traits={ SWE_interventionist_firebrand }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=5 }
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_rickard_sandler
+			portraits={ civilian={ small=GFX_idea_generic_political_advisor_europe_1 } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAI_bz_interventionist_firebrand
+				traits={ SWE_interventionist_firebrand }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=5 }
+			}
+		}
+	}
+	IAI_db_code_breaker={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_arne_beurling
+			portraits={ civilian={ small=GFX_portrait_SWE_arne_beurling_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=YFS_db_code_breaker
+				traits={ code_breaker }
+
+				available={
+					has_intelligence_agency=yes
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={
+					factor=1
+					modifier={
+						has_intelligence_agency=no
+						factor=0
+					}
+				}
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_arne_beurling
+			portraits={ civilian={ small=GFX_Portrait_Europe_Generic_3_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=YFS_db_code_breaker
+				traits={ code_breaker }
+
+				available={
+					has_intelligence_agency=yes
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={
+					factor=1
+					modifier={
+						has_intelligence_agency=no
+						factor=0
+					}
+				}
+			}
+		}
+	}
+	IAI_d_army_chief_drill={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_oscar_nygren
+			portraits={
+				army={
+					large=GFX_portrait_SWE_oscar_nygren
+					small=GFX_portrait_SWE_oscar_nygren_small
+				}
+			}
+
+			advisor={
+				slot=army_chief
+				idea_token=IAI_d_army_chief_drill
+				cost=100
+				traits={ army_chief_drill_2 }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_oscar_nygren
+			portraits={ army={ small=GFX_Portrait_Europe_Generic_land_2_small } }
+
+			advisor={
+				slot=army_chief
+				idea_token=IAI_d_army_chief_drill
+				cost=100
+				traits={ army_chief_drill_2 }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
 			}
 		}
 	}

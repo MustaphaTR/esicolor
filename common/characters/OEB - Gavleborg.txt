@@ -26,4 +26,133 @@
 			}
 		}
 	}
+
+	#Advisors
+	OEB_ad_communist_revolutionary={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_ture_nerman
+			portraits={ civilian={ small=GFX_portrait_SWE_ture_nerman_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=OEB_ad_communist_revolutionary
+				traits={ communist_revolutionary }
+
+				available={
+					if={
+						limit={ has_focus_tree=horn_of_africa_tree }
+
+						OR={
+							has_government=communism
+							has_completed_focus=HOA_a_change_in_course
+						}
+					}
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						38={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={
+					factor=0
+
+					modifier={
+						has_country_flag=ai_go_communism
+						NOT={ has_government=communism }
+
+						add=30
+					}
+				}
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_ture_nerman
+			portraits={ civilian={ small=GFX_idea_generic_political_advisor_europe_4 } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=OEB_ad_communist_revolutionary
+				traits={ communist_revolutionary }
+
+				available={
+					if={
+						limit={ has_focus_tree=horn_of_africa_tree }
+
+						OR={
+							has_government=communism
+							has_completed_focus=HOA_a_change_in_course
+						}
+					}
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						38={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={
+					factor=0
+
+					modifier={
+						has_country_flag=ai_go_communism
+						NOT={ has_government=communism }
+
+						add=30
+					}
+				}
+			}
+		}
+	}
+	OEB_bi_smooth_talking_charmer={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_nils_flyg
+			portraits={
+				civilian={
+					large=GFX_portrait_SWE_nils_flyg
+					small=GFX_portrait_SWE_nils_flyg_small
+				}
+			}
+
+			advisor={
+				slot=political_advisor
+				idea_token=OEB_bi_smooth_talking_charmer
+				traits={ smooth_talking_charmer }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						38={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=1 }
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_nils_flyg
+			portraits={ civilian={ small=GFX_portrait_europe_generic_5_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=OEB_bi_smooth_talking_charmer
+				traits={ smooth_talking_charmer }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						38={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=1 }
+			}
+		}
+	}
 }

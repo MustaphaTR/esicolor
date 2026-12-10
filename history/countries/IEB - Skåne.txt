@@ -21,6 +21,15 @@ set_politics = {
 }
 
 recruit_character = IEB_axel_pehrssonbramstorp
+recruit_character = IEB_bm_suffragette
+random_character = { limit = { is_character = IEB_bm_suffragette } 138 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = IEB_a_military_theorist
+set_country_flag = has_custom_military_theorist
+set_country_flag = has_custom_army_entrenchment
+random_character = { limit = { is_character = IEB_a_military_theorist } 913 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = IEB_b_army_chief_defensive
+set_country_flag = has_custom_army_chief_defensive
+random_character = { limit = { is_character = IEB_b_army_chief_defensive } 913 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {
 	can_generate_female_aces = yes
