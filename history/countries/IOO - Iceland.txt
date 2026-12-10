@@ -25,17 +25,21 @@ recruit_character = IOO_bk_economist
 if = {
 	limit = { has_dlc = "Arms Against Tyranny" }
 
+	set_country_flag = has_custom_economist
 	random_character = { limit = { is_character = IOO_bk_economist } 100 = { add_to_array = { state_advisors = PREV } } }
 
 	else = {
+		set_country_flag = has_custom_democratic_reformer
 		random_character = { limit = { is_character = IOO_ab_democratic_reformer } 100 = { add_to_array = { state_advisors = PREV } } }
 	}
 }
 recruit_character = IOO_ba_popular_figurehead
+set_country_flag = has_custom_popular_figurehead
 random_character = { limit = { is_character = IOO_ba_popular_figurehead } 100 = { add_to_array = { state_advisors = PREV } } }
 recruit_character = IOO_be_progressive_doctor
 random_character = { limit = { is_character = IOO_be_progressive_doctor } 100 = { add_to_array = { state_advisors = PREV } } }
 recruit_character = IOO_bm_captain_of_industry
+set_country_flag = has_custom_captain_of_industry
 random_character = { limit = { is_character = IOO_bm_captain_of_industry } 100 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {

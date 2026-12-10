@@ -4513,8 +4513,10 @@ remove_political_advisor = {
 generate_political_advisors = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = popular_figurehead_disabled }
-			has_custom_popular_figurehead = no
+			NOT = {
+				has_country_flag = popular_figurehead_disabled
+				has_country_flag = has_custom_popular_figurehead
+			}
 		}
 
 		generate_generic_popular_figurehead = yes
@@ -4522,15 +4524,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = popular_figurehead_disabled
-			has_custom_popular_figurehead = yes
+			has_country_flag = has_custom_popular_figurehead
 		}
 
 		retire_popular_figurehead = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = propaganda_expert_disabled }
-			has_custom_propaganda_expert = no
+			NOT = {
+				has_country_flag = propaganda_expert_disabled
+				has_country_flag = has_custom_propaganda_expert
+			}
 		}
 
 		generate_generic_propaganda_expert = yes
@@ -4538,15 +4542,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = propaganda_expert_disabled
-			has_custom_propaganda_expert = yes
+			has_country_flag = has_custom_propaganda_expert
 		}
 
 		retire_propaganda_expert = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = silent_workhorse_disabled }
-			has_custom_silent_workhorse = no
+			NOT = {
+				has_country_flag = silent_workhorse_disabled
+				has_country_flag = has_custom_silent_workhorse
+			}
 		}
 
 		generate_generic_silent_workhorse = yes
@@ -4554,15 +4560,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = silent_workhorse_disabled
-			has_custom_silent_workhorse = yes
+			has_country_flag = has_custom_silent_workhorse
 		}
 
 		retire_silent_workhorse = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = prince_of_terror_disabled }
-			has_custom_prince_of_terror = no
+			NOT = {
+				has_country_flag = prince_of_terror_disabled
+				has_country_flag = has_custom_prince_of_terror
+			}
 		}
 
 		generate_generic_prince_of_terror = yes
@@ -4570,15 +4578,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = prince_of_terror_disabled
-			has_custom_prince_of_terror = yes
+			has_country_flag = has_custom_prince_of_terror
 		}
 
 		retire_prince_of_terror = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = backroom_backstabber_disabled }
-			has_custom_backroom_backstabber = no
+			NOT = {
+				has_country_flag = backroom_backstabber_disabled
+				has_country_flag = has_custom_backroom_backstabber
+			}
 		}
 
 		generate_generic_backroom_backstabber = yes
@@ -4586,15 +4596,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = backroom_backstabber_disabled
-			has_custom_backroom_backstabber = yes
+			has_country_flag = has_custom_backroom_backstabber
 		}
 
 		retire_backroom_backstabber = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = editor_disabled }
-			has_custom_editor = no
+			NOT = {
+				has_country_flag = editor_disabled
+				has_country_flag = has_custom_editor
+			}
 		}
 
 		generate_generic_editor = yes
@@ -4602,15 +4614,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = editor_disabled
-			has_custom_editor = yes
+			has_country_flag = has_custom_editor
 		}
 
 		retire_editor = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = compassionate_gentleman_disabled }
-			has_custom_compassionate_gentleman = no
+			NOT = {
+				has_country_flag = compassionate_gentleman_disabled
+				has_country_flag = has_custom_compassionate_gentleman
+			}
 		}
 
 		generate_generic_compassionate_gentleman = yes
@@ -4618,15 +4632,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = compassionate_gentleman_disabled
-			has_custom_compassionate_gentleman = yes
+			has_country_flag = has_custom_compassionate_gentleman
 		}
 
 		retire_compassionate_gentleman = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = smooth_talking_charmer_disabled }
-			has_custom_smooth_talking_charmer = no
+			NOT = {
+				has_country_flag = smooth_talking_charmer_disabled
+				has_country_flag = has_custom_smooth_talking_charmer
+			}
 		}
 
 		generate_generic_smooth_talking_charmer = yes
@@ -4634,15 +4650,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = smooth_talking_charmer_disabled
-			has_custom_smooth_talking_charmer = yes
+			has_country_flag = has_custom_smooth_talking_charmer
 		}
 
 		retire_smooth_talking_charmer = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = financial_expert_disabled }
-			has_custom_financial_expert = no
+			NOT = {
+				has_country_flag = financial_expert_disabled
+				has_country_flag = has_custom_financial_expert
+			}
 		}
 
 		generate_generic_financial_expert = yes
@@ -4650,15 +4668,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = financial_expert_disabled
-			has_custom_financial_expert = yes
+			has_country_flag = has_custom_financial_expert
 		}
 
 		retire_financial_expert = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = economist_disabled }
-			has_custom_economist = no
+			NOT = {
+				has_country_flag = economist_disabled
+				has_country_flag = has_custom_economist
+			}
 		}
 
 		generate_generic_economist = yes
@@ -4666,15 +4686,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = economist_disabled
-			has_custom_economist = yes
+			has_country_flag = has_custom_economist
 		}
 
 		retire_economist = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = technocrat_disabled }
-			has_custom_technocrat = no
+			NOT = {
+				has_country_flag = technocrat_disabled
+				has_country_flag = has_custom_technocrat
+			}
 		}
 
 		generate_generic_technocrat = yes
@@ -4682,15 +4704,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = technocrat_disabled
-			has_custom_technocrat = yes
+			has_country_flag = has_custom_technocrat
 		}
 
 		retire_technocrat = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = captain_of_industry_disabled }
-			has_custom_captain_of_industry = no
+			NOT = {
+				has_country_flag = captain_of_industry_disabled
+				has_country_flag = has_custom_captain_of_industry
+			}
 		}
 
 		generate_generic_captain_of_industry = yes
@@ -4698,15 +4722,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = captain_of_industry_disabled
-			has_custom_captain_of_industry = yes
+			has_country_flag = has_custom_captain_of_industry
 		}
 
 		retire_captain_of_industry = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = war_industrialist_disabled }
-			has_custom_war_industrialist = no
+			NOT = {
+				has_country_flag = war_industrialist_disabled
+				has_country_flag = has_custom_war_industrialist
+			}
 		}
 
 		generate_generic_war_industrialist = yes
@@ -4714,15 +4740,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = war_industrialist_disabled
-			has_custom_war_industrialist = yes
+			has_country_flag = has_custom_war_industrialist
 		}
 
 		retire_war_industrialist = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = naval_architect_disabled }
-			has_custom_naval_architect = no
+			NOT = {
+				has_country_flag = naval_architect_disabled
+				has_country_flag = has_custom_naval_architect
+			}
 		}
 
 		generate_generic_naval_architect = yes
@@ -4730,15 +4758,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = naval_architect_disabled
-			has_custom_naval_architect = yes
+			has_country_flag = has_custom_naval_architect
 		}
 
 		retire_naval_architect = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = fortification_engineer_disabled }
-			has_custom_fortification_engineer = no
+			NOT = {
+				has_country_flag = fortification_engineer_disabled
+				has_country_flag = has_custom_fortification_engineer
+			}
 		}
 
 		generate_generic_fortification_engineer = yes
@@ -4746,15 +4776,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = fortification_engineer_disabled
-			has_custom_fortification_engineer = yes
+			has_country_flag = has_custom_fortification_engineer
 		}
 
 		retire_fortification_engineer = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = quartermaster_general_disabled }
-			has_custom_quartermaster_general = no
+			NOT = {
+				has_country_flag = quartermaster_general_disabled
+				has_country_flag = has_custom_quartermaster_general
+			}
 		}
 
 		generate_generic_quartermaster_general = yes
@@ -4762,15 +4794,17 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = quartermaster_general_disabled
-			has_custom_quartermaster_general = yes
+			has_country_flag = has_custom_quartermaster_general
 		}
 
 		retire_quartermaster_general = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = armaments_organizer_disabled }
-			has_custom_armaments_organizer = no
+			NOT = {
+				has_country_flag = armaments_organizer_disabled
+				has_country_flag = has_custom_armaments_organizer
+			}
 		}
 
 		generate_generic_armaments_organizer = yes
@@ -4778,7 +4812,7 @@ generate_political_advisors = {
 	else_if = {
 		limit = {
 			has_country_flag = armaments_organizer_disabled
-			has_custom_armaments_organizer = yes
+			has_country_flag = has_custom_armaments_organizer
 		}
 
 		retire_armaments_organizer = yes
@@ -5007,24 +5041,68 @@ generate_theorists = {
 		limit = { NOT = { has_country_flag = military_theorist_disabled } }
 
 		if = {
-			limit = { has_country_flag = mobile_warfare_expert_enabled }
+			limit = {
+				has_country_flag = mobile_warfare_expert_enabled
+				NOT = { has_country_flag = has_custom_mobile_warfare_expert }
+			}
 
 			generate_generic_mobile_warfare_expert = yes
 		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = mobile_warfare_expert_enabled }
+				has_country_flag = has_custom_mobile_warfare_expert
+			}
+
+			retire_mobile_warfare_expert = yes
+		}
 		if = {
-			limit = { has_country_flag = superior_firepower_expert_enabled }
+			limit = {
+				has_country_flag = superior_firepower_expert_enabled
+				NOT = { has_country_flag = has_custom_superior_firepower_expert }
+			}
 
 			generate_generic_superior_firepower_expert = yes
 		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = superior_firepower_expert_enabled }
+				has_country_flag = has_custom_superior_firepower_expert
+			}
+
+			retire_superior_firepower_expert = yes
+		}
 		if = {
-			limit = { has_country_flag = grand_battle_plan_expert_enabled }
+			limit = {
+				has_country_flag = grand_battle_plan_expert_enabled
+				NOT = { has_country_flag = has_custom_grand_battle_plan_expert }
+			}
 
 			generate_generic_grand_battle_plan_expert = yes
 		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = grand_battle_plan_expert_enabled }
+				has_country_flag = has_custom_grand_battle_plan_expert
+			}
+
+			retire_grand_battle_plan_expert = yes
+		}
 		if = {
-			limit = { has_country_flag = mass_assault_expert_enabled }
+			limit = {
+				has_country_flag = mass_assault_expert_enabled
+				NOT = { has_country_flag = has_custom_mass_assault_expert }
+			}
 
 			generate_generic_mass_assault_expert = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = mass_assault_expert_enabled }
+				has_country_flag = has_custom_mass_assault_expert
+			}
+
+			retire_mass_assault_expert = yes
 		}
 		if = {
 			limit = {
@@ -5037,28 +5115,76 @@ generate_theorists = {
 					}
 					has_country_flag = all_advisors_enabled
 				}
+				NOT = { has_country_flag = has_custom_military_theorist }
 			}
 
 			generate_generic_military_theorist = yes
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_country_flag = mobile_warfare_expert_enabled
+					has_country_flag = superior_firepower_expert_enabled
+					has_country_flag = grand_battle_plan_expert_enabled
+					has_country_flag = mass_assault_expert_enabled
+				}
+				NOT = { has_country_flag = all_advisors_enabled }
+				has_country_flag = has_custom_military_theorist
+			}
+
+			retire_military_theorist = yes
 		}
 	}
 	if = {
 		limit = { NOT = { has_country_flag = naval_theorist_disabled } }
 
 		if = {
-			limit = { has_country_flag = naval_aviation_pioneer_enabled }
+			limit = {
+				has_country_flag = naval_aviation_pioneer_enabled
+				NOT = { has_country_flag = has_custom_naval_aviation_pioneer }
+			}
 
 			generate_generic_naval_aviation_pioneer = yes
 		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = naval_aviation_pioneer_enabled }
+				has_country_flag = has_custom_naval_aviation_pioneer
+			}
+
+			retire_naval_aviation_pioneer = yes
+		}
 		if = {
-			limit = { has_country_flag = grand_fleet_proponent_enabled }
+			limit = {
+				has_country_flag = grand_fleet_proponent_enabled
+				NOT = { has_country_flag = has_custom_grand_fleet_proponent }
+			}
 
 			generate_generic_grand_fleet_proponent = yes
 		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = grand_fleet_proponent_enabled }
+				has_country_flag = has_custom_grand_fleet_proponent
+			}
+
+			retire_grand_fleet_proponent = yes
+		}
 		if = {
-			limit = { has_country_flag = submarine_specialist_enabled }
+			limit = {
+				has_country_flag = submarine_specialist_enabled
+				NOT = { has_country_flag = has_custom_submarine_specialist }
+			}
 
 			generate_generic_submarine_specialist = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = submarine_specialist_enabled }
+				has_country_flag = has_custom_submarine_specialist
+			}
+
+			retire_submarine_specialist = yes
 		}
 		if = {
 			limit = {
@@ -5070,28 +5196,64 @@ generate_theorists = {
 					}
 					has_country_flag = all_advisors_enabled
 				}
+				NOT = { has_country_flag = has_custom_naval_theorist }
 			}
 
 			generate_generic_naval_theorist = yes
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_country_flag = naval_aviation_pioneer_enabled
+					has_country_flag = grand_fleet_proponent_enabled
+					has_country_flag = submarine_specialist_enabled
+				}
+				NOT = { has_country_flag = all_advisors_enabled }
+				has_country_flag = has_custom_naval_theorist
+			}
+
+			retire_naval_theorist = yes
 		}
 	}
 	if = {
 		limit = { NOT = { has_country_flag = air_warfare_theorist_disabled } }
 
 		if = {
-			limit = { has_country_flag = victory_through_airpower_enabled }
+			limit = {
+				has_country_flag = victory_through_airpower_enabled
+				NOT = { has_country_flag = has_custom_victory_through_airpower }
+			}
 
 			generate_generic_victory_through_airpower = yes
 		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = victory_through_airpower_enabled }
+				has_country_flag = has_custom_victory_through_airpower
+			}
+
+			retire_victory_through_airpower = yes
+		}
 		if = {
-			limit = { has_country_flag = close_air_support_proponent_enabled }
+			limit = {
+				has_country_flag = close_air_support_proponent_enabled
+				NOT = { has_country_flag = has_custom_close_air_support_proponent }
+			}
 
 			generate_generic_close_air_support_proponent = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = close_air_support_proponent_enabled }
+				has_country_flag = has_custom_close_air_support_proponent
+			}
+
+			retire_close_air_support_proponent = yes
 		}
 		if = {
 			limit = {
 				has_country_flag = assault_avaition_enabled
-				has_custom_assault_avaition = no
+				NOT = { has_country_flag = has_custom_assault_avaition }
 			}
 
 			generate_generic_assault_avaition = yes
@@ -5099,7 +5261,7 @@ generate_theorists = {
 		else_if = {
 			limit = {
 				NOT = { has_country_flag = assault_avaition_enabled }
-				has_custom_assault_avaition = yes
+				has_country_flag = has_custom_assault_avaition
 			}
 
 			retire_assault_avaition = yes
@@ -5114,7 +5276,7 @@ generate_theorists = {
 					}
 					has_country_flag = all_advisors_enabled
 				}
-				has_custom_air_warfare_theorist = no
+				NOT = { has_country_flag = has_custom_air_warfare_theorist }
 			}
 
 			generate_generic_air_warfare_theorist = yes
@@ -5127,7 +5289,7 @@ generate_theorists = {
 					has_country_flag = assault_avaition_enabled
 				}
 				NOT = { has_country_flag = all_advisors_enabled }
-				has_custom_air_warfare_theorist = yes
+				has_country_flag = has_custom_air_warfare_theorist
 			}
 
 			retire_air_warfare_theorist = yes
@@ -5266,8 +5428,10 @@ remove_army_chief = {
 generate_army_chiefs = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_chief_offensive_disabled }
-			has_custom_army_chief_offensive = no
+			NOT = {
+				has_country_flag = army_chief_offensive_disabled
+				has_country_flag = has_custom_army_chief_offensive
+			}
 		}
 
 		generate_generic_army_chief_offensive = yes
@@ -5275,15 +5439,17 @@ generate_army_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = army_chief_offensive_disabled
-			has_custom_army_chief_offensive = yes
+			has_country_flag = has_custom_army_chief_offensive
 		}
 
 		retire_army_chief_offensive = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_chief_defensive_disabled }
-			has_custom_army_chief_defensive = no
+			NOT = {
+				has_country_flag = army_chief_defensive_disabled
+				has_country_flag = has_custom_army_chief_defensive
+			}
 		}
 
 		generate_generic_army_chief_defensive = yes
@@ -5291,15 +5457,17 @@ generate_army_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = army_chief_defensive_disabled
-			has_custom_army_chief_defensive = yes
+			has_country_flag = has_custom_army_chief_defensive
 		}
 
 		retire_army_chief_defensive = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_chief_maneuver_disabled }
-			has_custom_army_chief_maneuver = no
+			NOT = {
+				has_country_flag = army_chief_maneuver_disabled
+				has_country_flag = has_custom_army_chief_maneuver
+			}
 		}
 
 		generate_generic_army_chief_maneuver = yes
@@ -5307,15 +5475,17 @@ generate_army_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = army_chief_maneuver_disabled
-			has_custom_army_chief_maneuver = yes
+			has_country_flag = has_custom_army_chief_maneuver
 		}
 
 		retire_army_chief_maneuver = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_chief_drill_disabled }
-			has_custom_army_chief_drill = no
+			NOT = {
+				has_country_flag = army_chief_drill_disabled
+				has_country_flag = has_custom_army_chief_drill
+			}
 		}
 
 		generate_generic_army_chief_drill = yes
@@ -5323,15 +5493,17 @@ generate_army_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = army_chief_drill_disabled
-			has_custom_army_chief_drill = yes
+			has_country_flag = has_custom_army_chief_drill
 		}
 
 		retire_army_chief_drill = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_chief_planning_disabled }
-			has_custom_army_chief_planning = no
+			NOT = {
+				has_country_flag = army_chief_planning_disabled
+				has_country_flag = has_custom_army_chief_planning
+			}
 		}
 
 		generate_generic_army_chief_planning = yes
@@ -5339,15 +5511,17 @@ generate_army_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = army_chief_planning_disabled
-			has_custom_army_chief_planning = yes
+			has_country_flag = has_custom_army_chief_planning
 		}
 
 		retire_army_chief_planning = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_chief_morale_disabled }
-			has_custom_army_chief_morale = no
+			NOT = {
+				has_country_flag = army_chief_morale_disabled
+				has_country_flag = has_custom_army_chief_morale
+			}
 		}
 
 		generate_generic_army_chief_morale = yes
@@ -5355,15 +5529,17 @@ generate_army_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = army_chief_morale_disabled
-			has_custom_army_chief_morale = yes
+			has_country_flag = has_custom_army_chief_morale
 		}
 
 		retire_army_chief_morale = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_chief_organizational_disabled }
-			has_custom_army_chief_organizational = no
+			NOT = {
+				has_country_flag = army_chief_organizational_disabled
+				has_country_flag = has_custom_army_chief_organizational
+			}
 		}
 
 		generate_generic_army_chief_organizational = yes
@@ -5371,15 +5547,17 @@ generate_army_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = army_chief_organizational_disabled
-			has_custom_army_chief_organizational = yes
+			has_country_flag = has_custom_army_chief_organizational
 		}
 
 		retire_army_chief_organizational = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_chief_entrenchment_disabled }
-			has_custom_army_chief_entrenchment = no
+			NOT = {
+				has_country_flag = army_chief_entrenchment_disabled
+				has_country_flag = has_custom_army_chief_entrenchment
+			}
 		}
 
 		generate_generic_army_chief_entrenchment = yes
@@ -5387,15 +5565,17 @@ generate_army_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = army_chief_entrenchment_disabled
-			has_custom_army_chief_entrenchment = yes
+			has_country_flag = has_custom_army_chief_entrenchment
 		}
 
 		retire_army_chief_entrenchment = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_chief_reform_disabled }
-			has_custom_army_chief_reform = no
+			NOT = {
+				has_country_flag = army_chief_reform_disabled
+				has_country_flag = has_custom_army_chief_reform
+			}
 		}
 
 		generate_generic_army_chief_reform = yes
@@ -5403,15 +5583,17 @@ generate_army_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = army_chief_reform_disabled
-			has_custom_army_chief_reform = yes
+			has_country_flag = has_custom_army_chief_reform
 		}
 
 		retire_army_chief_reform = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_chief_old_guard_disabled }
-			has_custom_army_chief_old_guard = no
+			NOT = {
+				has_country_flag = army_chief_old_guard_disabled
+				has_country_flag = has_custom_army_chief_old_guard
+			}
 		}
 
 		generate_generic_army_chief_old_guard = yes
@@ -5419,7 +5601,7 @@ generate_army_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = army_chief_old_guard_disabled
-			has_custom_army_chief_old_guard = yes
+			has_country_flag = has_custom_army_chief_old_guard
 		}
 
 		retire_army_chief_old_guard = yes
@@ -6316,8 +6498,10 @@ remove_navy_chief = {
 generate_navy_chiefs = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_chief_commerce_raiding_disabled }
-			has_custom_navy_chief_commerce_raiding = no
+			NOT = {
+				has_country_flag = navy_chief_commerce_raiding_disabled
+				has_country_flag = has_custom_navy_chief_commerce_raiding
+			}
 		}
 
 		generate_generic_navy_chief_commerce_raiding = yes
@@ -6325,15 +6509,17 @@ generate_navy_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_chief_commerce_raiding_disabled
-			has_custom_navy_chief_commerce_raiding = yes
+			has_country_flag = has_custom_navy_chief_commerce_raiding
 		}
 
 		retire_navy_chief_commerce_raiding = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_chief_maneuver_disabled }
-			has_custom_navy_chief_maneuver = no
+			NOT = {
+				has_country_flag = navy_chief_maneuver_disabled
+				has_country_flag = has_custom_navy_chief_maneuver
+			}
 		}
 
 		generate_generic_navy_chief_maneuver = yes
@@ -6341,15 +6527,17 @@ generate_navy_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_chief_maneuver_disabled
-			has_custom_navy_chief_maneuver = yes
+			has_country_flag = has_custom_navy_chief_maneuver
 		}
 
 		retire_navy_chief_maneuver = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_chief_decisive_battle_disabled }
-			has_custom_navy_chief_decisive_battle = no
+			NOT = {
+				has_country_flag = navy_chief_decisive_battle_disabled
+				has_country_flag = has_custom_navy_chief_decisive_battle
+			}
 		}
 
 		generate_generic_navy_chief_decisive_battle = yes
@@ -6357,15 +6545,17 @@ generate_navy_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_chief_decisive_battle_disabled
-			has_custom_navy_chief_decisive_battle = yes
+			has_country_flag = has_custom_navy_chief_decisive_battle
 		}
 
 		retire_navy_chief_decisive_battle = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_chief_naval_aviation_disabled }
-			has_custom_navy_chief_naval_aviation = no
+			NOT = {
+				has_country_flag = navy_chief_naval_aviation_disabled
+				has_country_flag = has_custom_navy_chief_naval_aviation
+			}
 		}
 
 		generate_generic_navy_chief_naval_aviation = yes
@@ -6373,15 +6563,17 @@ generate_navy_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_chief_naval_aviation_disabled
-			has_custom_navy_chief_naval_aviation = yes
+			has_country_flag = has_custom_navy_chief_naval_aviation
 		}
 
 		retire_navy_chief_naval_aviation = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_chief_naval_engineer_disabled }
-			has_custom_navy_chief_naval_engineer = no
+			NOT = {
+				has_country_flag = navy_chief_naval_engineer_disabled
+				has_country_flag = has_custom_navy_chief_naval_engineer
+			}
 		}
 
 		generate_generic_navy_chief_naval_engineer = yes
@@ -6389,15 +6581,17 @@ generate_navy_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_chief_naval_engineer_disabled
-			has_custom_navy_chief_naval_engineer = yes
+			has_country_flag = has_custom_navy_chief_naval_engineer
 		}
 
 		retire_navy_chief_naval_engineer = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_chief_reform_disabled }
-			has_custom_navy_chief_reform = no
+			NOT = {
+				has_country_flag = navy_chief_reform_disabled
+				has_country_flag = has_custom_navy_chief_reform
+			}
 		}
 
 		generate_generic_navy_chief_reform = yes
@@ -6405,15 +6599,17 @@ generate_navy_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_chief_reform_disabled
-			has_custom_navy_chief_reform = yes
+			has_country_flag = has_custom_navy_chief_reform
 		}
 
 		retire_navy_chief_reform = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_chief_old_guard_disabled }
-			has_custom_navy_chief_old_guard = no
+			NOT = {
+				has_country_flag = navy_chief_old_guard_disabled
+				has_country_flag = has_custom_navy_chief_old_guard
+			}
 		}
 
 		generate_generic_navy_chief_old_guard = yes
@@ -6421,7 +6617,7 @@ generate_navy_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_chief_old_guard_disabled
-			has_custom_navy_chief_old_guard = yes
+			has_country_flag = has_custom_navy_chief_old_guard
 		}
 
 		retire_navy_chief_old_guard = yes
@@ -7036,8 +7232,10 @@ remove_air_chief = {
 generate_air_chiefs = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_chief_night_operations_disabled }
-			has_custom_air_chief_night_operations = no
+			NOT = {
+				has_country_flag = air_chief_night_operations_disabled
+				has_country_flag = has_custom_air_chief_night_operations
+			}
 		}
 
 		generate_generic_air_chief_night_operations = yes
@@ -7045,15 +7243,17 @@ generate_air_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = air_chief_night_operations_disabled
-			has_custom_air_chief_night_operations = yes
+			has_country_flag = has_custom_air_chief_night_operations
 		}
 
 		retire_air_chief_night_operations = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_chief_ground_support_disabled }
-			has_custom_air_chief_ground_support = no
+			NOT = {
+				has_country_flag = air_chief_ground_support_disabled
+				has_country_flag = has_custom_air_chief_ground_support
+			}
 		}
 
 		generate_generic_air_chief_ground_support = yes
@@ -7061,15 +7261,17 @@ generate_air_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = air_chief_ground_support_disabled
-			has_custom_air_chief_ground_support = yes
+			has_country_flag = has_custom_air_chief_ground_support
 		}
 
 		retire_air_chief_ground_support = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_chief_all_weather_disabled }
-			has_custom_air_chief_all_weather = no
+			NOT = {
+				has_country_flag = air_chief_all_weather_disabled
+				has_country_flag = has_custom_air_chief_all_weather
+			}
 		}
 
 		generate_generic_air_chief_all_weather = yes
@@ -7077,15 +7279,17 @@ generate_air_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = air_chief_all_weather_disabled
-			has_custom_air_chief_all_weather = yes
+			has_country_flag = has_custom_air_chief_all_weather
 		}
 
 		retire_air_chief_all_weather = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_chief_safety_disabled }
-			has_custom_air_chief_safety = no
+			NOT = {
+				has_country_flag = air_chief_safety_disabled
+				has_country_flag = has_custom_air_chief_safety
+			}
 		}
 
 		generate_generic_air_chief_safety = yes
@@ -7093,15 +7297,17 @@ generate_air_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = air_chief_safety_disabled
-			has_custom_air_chief_safety = yes
+			has_country_flag = has_custom_air_chief_safety
 		}
 
 		retire_air_chief_safety = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_chief_reform_disabled }
-			has_custom_air_chief_reform = no
+			NOT = {
+				has_country_flag = air_chief_reform_disabled
+				has_country_flag = has_custom_air_chief_reform
+			}
 		}
 
 		generate_generic_air_chief_reform = yes
@@ -7109,15 +7315,17 @@ generate_air_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = air_chief_reform_disabled
-			has_custom_air_chief_reform = yes
+			has_country_flag = has_custom_air_chief_reform
 		}
 
 		retire_air_chief_reform = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_chief_old_guard_disabled }
-			has_custom_air_chief_old_guard = no
+			NOT = {
+				has_country_flag = air_chief_old_guard_disabled
+				has_country_flag = has_custom_air_chief_old_guard
+			}
 		}
 
 		generate_generic_air_chief_old_guard = yes
@@ -7125,7 +7333,7 @@ generate_air_chiefs = {
 	else_if = {
 		limit = {
 			has_country_flag = air_chief_old_guard_disabled
-			has_custom_air_chief_old_guard = yes
+			has_country_flag = has_custom_air_chief_old_guard
 		}
 
 		retire_air_chief_old_guard = yes
@@ -7649,8 +7857,10 @@ remove_high_command_army_specific = {
 generate_high_command_army_specific = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_infantry_disabled }
-			has_custom_army_infantry = no
+			NOT = {
+				has_country_flag = army_infantry_disabled
+				has_country_flag = has_custom_army_infantry
+			}
 		}
 
 		generate_generic_army_infantry = yes
@@ -7658,15 +7868,17 @@ generate_high_command_army_specific = {
 	else_if = {
 		limit = {
 			has_country_flag = army_infantry_disabled
-			has_custom_army_infantry = yes
+			has_country_flag = has_custom_army_infantry
 		}
 
 		retire_army_infantry = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_artillery_disabled }
-			has_custom_army_artillery = no
+			NOT = {
+				has_country_flag = army_artillery_disabled
+				has_country_flag = has_custom_army_artillery
+			}
 		}
 
 		generate_generic_army_artillery = yes
@@ -7674,15 +7886,17 @@ generate_high_command_army_specific = {
 	else_if = {
 		limit = {
 			has_country_flag = army_artillery_disabled
-			has_custom_army_artillery = yes
+			has_country_flag = has_custom_army_artillery
 		}
 
 		retire_army_artillery = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_cavalry_disabled }
-			has_custom_army_cavalry = no
+			NOT = {
+				has_country_flag = army_cavalry_disabled
+				has_country_flag = has_custom_army_cavalry
+			}
 		}
 
 		generate_generic_army_cavalry = yes
@@ -7690,15 +7904,17 @@ generate_high_command_army_specific = {
 	else_if = {
 		limit = {
 			has_country_flag = army_cavalry_disabled
-			has_custom_army_cavalry = yes
+			has_country_flag = has_custom_army_cavalry
 		}
 
 		retire_army_cavalry = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_combined_arms_disabled }
-			has_custom_army_combined_arms = no
+			NOT = {
+				has_country_flag = army_combined_arms_disabled
+				has_country_flag = has_custom_army_combined_arms
+			}
 		}
 
 		generate_generic_army_combined_arms = yes
@@ -7706,15 +7922,17 @@ generate_high_command_army_specific = {
 	else_if = {
 		limit = {
 			has_country_flag = army_combined_arms_disabled
-			has_custom_army_combined_arms = yes
+			has_country_flag = has_custom_army_combined_arms
 		}
 
 		retire_army_combined_arms = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_armored_disabled }
-			has_custom_army_armored = no
+			NOT = {
+				has_country_flag = army_armored_disabled
+				has_country_flag = has_custom_army_armored
+			}
 		}
 
 		generate_generic_army_armored = yes
@@ -7722,15 +7940,17 @@ generate_high_command_army_specific = {
 	else_if = {
 		limit = {
 			has_country_flag = army_armored_disabled
-			has_custom_army_armored = yes
+			has_country_flag = has_custom_army_armored
 		}
 
 		retire_army_armored = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_commando_disabled }
-			has_custom_army_commando = no
+			NOT = {
+				has_country_flag = army_commando_disabled
+				has_country_flag = has_custom_army_commando
+			}
 		}
 
 		generate_generic_army_commando = yes
@@ -7738,7 +7958,7 @@ generate_high_command_army_specific = {
 	else_if = {
 		limit = {
 			has_country_flag = army_commando_disabled
-			has_custom_army_commando = yes
+			has_country_flag = has_custom_army_commando
 		}
 
 		retire_army_commando = yes
@@ -8380,8 +8600,10 @@ remove_high_command_army_generic = {
 generate_high_command_army_generic = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_entrenchment_disabled }
-			has_custom_army_entrenchment = no
+			NOT = {
+				has_country_flag = army_entrenchment_disabled
+				has_country_flag = has_custom_army_entrenchment
+			}
 		}
 
 		generate_generic_army_entrenchment = yes
@@ -8389,15 +8611,17 @@ generate_high_command_army_generic = {
 	else_if = {
 		limit = {
 			has_country_flag = army_entrenchment_disabled
-			has_custom_army_entrenchment = yes
+			has_country_flag = has_custom_army_entrenchment
 		}
 
 		retire_army_entrenchment = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_logistics_disabled }
-			has_custom_army_logistics = no
+			NOT = {
+				has_country_flag = army_logistics_disabled
+				has_country_flag = has_custom_army_logistics
+			}
 		}
 
 		generate_generic_army_logistics = yes
@@ -8405,15 +8629,17 @@ generate_high_command_army_generic = {
 	else_if = {
 		limit = {
 			has_country_flag = army_logistics_disabled
-			has_custom_army_logistics = yes
+			has_country_flag = has_custom_army_logistics
 		}
 
 		retire_army_logistics = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_regrouping_disabled }
-			has_custom_army_regrouping = no
+			NOT = {
+				has_country_flag = army_regrouping_disabled
+				has_country_flag = has_custom_army_regrouping
+			}
 		}
 
 		generate_generic_army_regrouping = yes
@@ -8421,15 +8647,17 @@ generate_high_command_army_generic = {
 	else_if = {
 		limit = {
 			has_country_flag = army_regrouping_disabled
-			has_custom_army_regrouping = yes
+			has_country_flag = has_custom_army_regrouping
 		}
 
 		retire_army_regrouping = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_concealment_disabled }
-			has_custom_army_concealment = no
+			NOT = {
+				has_country_flag = army_concealment_disabled
+				has_country_flag = has_custom_army_concealment
+			}
 		}
 
 		generate_generic_army_concealment = yes
@@ -8437,15 +8665,17 @@ generate_high_command_army_generic = {
 	else_if = {
 		limit = {
 			has_country_flag = army_concealment_disabled
-			has_custom_army_concealment = yes
+			has_country_flag = has_custom_army_concealment
 		}
 
 		retire_army_concealment = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_radio_intelligence_disabled }
-			has_custom_army_radio_intelligence = no
+			NOT = {
+				has_country_flag = army_radio_intelligence_disabled
+				has_country_flag = has_custom_army_radio_intelligence
+			}
 		}
 
 		generate_generic_army_radio_intelligence = yes
@@ -8453,15 +8683,17 @@ generate_high_command_army_generic = {
 	else_if = {
 		limit = {
 			has_country_flag = army_radio_intelligence_disabled
-			has_custom_army_radio_intelligence = yes
+			has_country_flag = has_custom_army_radio_intelligence
 		}
 
 		retire_army_radio_intelligence = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_adaptive_engineer_disabled }
-			has_custom_army_adaptive_engineer = no
+			NOT = {
+				has_country_flag = army_adaptive_engineer_disabled
+				has_country_flag = has_custom_army_adaptive_engineer
+			}
 		}
 
 		generate_generic_army_adaptive_engineer = yes
@@ -8469,15 +8701,17 @@ generate_high_command_army_generic = {
 	else_if = {
 		limit = {
 			has_country_flag = army_adaptive_engineer_disabled
-			has_custom_army_adaptive_engineer = yes
+			has_country_flag = has_custom_army_adaptive_engineer
 		}
 
 		retire_army_adaptive_engineer = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = army_jungle_warfare_disabled }
-			has_custom_army_jungle_warfare = no
+			NOT = {
+				has_country_flag = army_jungle_warfare_disabled
+				has_country_flag = has_custom_army_jungle_warfare
+			}
 		}
 
 		generate_generic_army_jungle_warfare = yes
@@ -8485,7 +8719,7 @@ generate_high_command_army_generic = {
 	else_if = {
 		limit = {
 			has_country_flag = army_jungle_warfare_disabled
-			has_custom_army_jungle_warfare = yes
+			has_country_flag = has_custom_army_jungle_warfare
 		}
 
 		retire_army_jungle_warfare = yes
@@ -9230,8 +9464,10 @@ remove_high_command_navy = {
 generate_high_command_navy = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_amphibious_assault_disabled }
-			has_custom_navy_amphibious_assault = no
+			NOT = {
+				has_country_flag = navy_amphibious_assault_disabled
+				has_country_flag = has_custom_navy_amphibious_assault
+			}
 		}
 
 		generate_generic_navy_amphibious_assault = yes
@@ -9239,15 +9475,17 @@ generate_high_command_navy = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_amphibious_assault_disabled
-			has_custom_navy_amphibious_assault = yes
+			has_country_flag = has_custom_navy_amphibious_assault
 		}
 
 		retire_navy_amphibious_assault = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_fleet_logistics_disabled }
-			has_custom_navy_fleet_logistics = no
+			NOT = {
+				has_country_flag = navy_fleet_logistics_disabled
+				has_country_flag = has_custom_navy_fleet_logistics
+			}
 		}
 
 		generate_generic_navy_fleet_logistics = yes
@@ -9255,15 +9493,17 @@ generate_high_command_navy = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_fleet_logistics_disabled
-			has_custom_navy_fleet_logistics = yes
+			has_country_flag = has_custom_navy_fleet_logistics
 		}
 
 		retire_navy_fleet_logistics = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_naval_air_defense_disabled }
-			has_custom_navy_naval_air_defense = no
+			NOT = {
+				has_country_flag = navy_naval_air_defense_disabled
+				has_country_flag = has_custom_navy_naval_air_defense
+			}
 		}
 
 		generate_generic_navy_naval_air_defense = yes
@@ -9271,15 +9511,17 @@ generate_high_command_navy = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_naval_air_defense_disabled
-			has_custom_navy_naval_air_defense = yes
+			has_country_flag = has_custom_navy_naval_air_defense
 		}
 
 		retire_navy_naval_air_defense = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_anti_submarine_disabled }
-			has_custom_navy_anti_submarine = no
+			NOT = {
+				has_country_flag = navy_anti_submarine_disabled
+				has_country_flag = has_custom_navy_anti_submarine
+			}
 		}
 
 		generate_generic_navy_anti_submarine = yes
@@ -9287,15 +9529,17 @@ generate_high_command_navy = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_anti_submarine_disabled
-			has_custom_navy_anti_submarine = yes
+			has_country_flag = has_custom_navy_anti_submarine
 		}
 
 		retire_navy_anti_submarine = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_submarine_disabled }
-			has_custom_navy_submarine = no
+			NOT = {
+				has_country_flag = navy_submarine_disabled
+				has_country_flag = has_custom_navy_submarine
+			}
 		}
 
 		generate_generic_navy_submarine = yes
@@ -9303,15 +9547,17 @@ generate_high_command_navy = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_submarine_disabled
-			has_custom_navy_submarine = yes
+			has_country_flag = has_custom_navy_submarine
 		}
 
 		retire_navy_submarine = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_capital_ship_disabled }
-			has_custom_navy_capital_ship = no
+			NOT = {
+				has_country_flag = navy_capital_ship_disabled
+				has_country_flag = has_custom_navy_capital_ship
+			}
 		}
 
 		generate_generic_navy_capital_ship = yes
@@ -9319,15 +9565,17 @@ generate_high_command_navy = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_capital_ship_disabled
-			has_custom_navy_capital_ship = yes
+			has_country_flag = has_custom_navy_capital_ship
 		}
 
 		retire_navy_capital_ship = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_screen_disabled }
-			has_custom_navy_screen = no
+			NOT = {
+				has_country_flag = navy_screen_disabled
+				has_country_flag = has_custom_navy_screen
+			}
 		}
 
 		generate_generic_navy_screen = yes
@@ -9335,15 +9583,17 @@ generate_high_command_navy = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_screen_disabled
-			has_custom_navy_screen = yes
+			has_country_flag = has_custom_navy_screen
 		}
 
 		retire_navy_screen = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = navy_carrier_disabled }
-			has_custom_navy_carrier = no
+			NOT = {
+				has_country_flag = navy_carrier_disabled
+				has_country_flag = has_custom_navy_carrier
+			}
 		}
 
 		generate_generic_navy_carrier = yes
@@ -9351,7 +9601,7 @@ generate_high_command_navy = {
 	else_if = {
 		limit = {
 			has_country_flag = navy_carrier_disabled
-			has_custom_navy_carrier = yes
+			has_country_flag = has_custom_navy_carrier
 		}
 
 		retire_navy_carrier = yes
@@ -10190,8 +10440,10 @@ remove_high_command_air = {
 generate_high_command_air = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_air_superiority_disabled }
-			has_custom_air_air_superiority = no
+			NOT = {
+				has_country_flag = air_air_superiority_disabled
+				has_country_flag = has_custom_air_air_superiority
+			}
 		}
 
 		generate_generic_air_air_superiority = yes
@@ -10199,15 +10451,17 @@ generate_high_command_air = {
 	else_if = {
 		limit = {
 			has_country_flag = air_air_superiority_disabled
-			has_custom_air_air_superiority = yes
+			has_country_flag = has_custom_air_air_superiority
 		}
 
 		retire_air_air_superiority = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_bomber_interception_disabled }
-			has_custom_air_bomber_interception = no
+			NOT = {
+				has_country_flag = air_bomber_interception_disabled
+				has_country_flag = has_custom_air_bomber_interception
+			}
 		}
 
 		generate_generic_air_bomber_interception = yes
@@ -10215,15 +10469,17 @@ generate_high_command_air = {
 	else_if = {
 		limit = {
 			has_country_flag = air_bomber_interception_disabled
-			has_custom_air_bomber_interception = yes
+			has_country_flag = has_custom_air_bomber_interception
 		}
 
 		retire_air_bomber_interception = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_close_air_support_disabled }
-			has_custom_air_close_air_support = no
+			NOT = {
+				has_country_flag = air_close_air_support_disabled
+				has_country_flag = has_custom_air_close_air_support
+			}
 		}
 
 		generate_generic_air_close_air_support = yes
@@ -10231,15 +10487,17 @@ generate_high_command_air = {
 	else_if = {
 		limit = {
 			has_country_flag = air_close_air_support_disabled
-			has_custom_air_close_air_support = yes
+			has_country_flag = has_custom_air_close_air_support
 		}
 
 		retire_air_close_air_support = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_naval_strike_disabled }
-			has_custom_air_naval_strike = no
+			NOT = {
+				has_country_flag = air_naval_strike_disabled
+				has_country_flag = has_custom_air_naval_strike
+			}
 		}
 
 		generate_generic_air_naval_strike = yes
@@ -10247,15 +10505,17 @@ generate_high_command_air = {
 	else_if = {
 		limit = {
 			has_country_flag = air_naval_strike_disabled
-			has_custom_air_naval_strike = yes
+			has_country_flag = has_custom_air_naval_strike
 		}
 
 		retire_air_naval_strike = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_tactical_bombing_disabled }
-			has_custom_air_tactical_bombing = no
+			NOT = {
+				has_country_flag = air_tactical_bombing_disabled
+				has_country_flag = has_custom_air_tactical_bombing
+			}
 		}
 
 		generate_generic_air_tactical_bombing = yes
@@ -10263,15 +10523,17 @@ generate_high_command_air = {
 	else_if = {
 		limit = {
 			has_country_flag = air_tactical_bombing_disabled
-			has_custom_air_tactical_bombing = yes
+			has_country_flag = has_custom_air_tactical_bombing
 		}
 
 		retire_air_tactical_bombing = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_strategic_bombing_disabled }
-			has_custom_air_strategic_bombing = no
+			NOT = {
+				has_country_flag = air_strategic_bombing_disabled
+				has_country_flag = has_custom_air_strategic_bombing
+			}
 		}
 
 		generate_generic_air_strategic_bombing = yes
@@ -10279,15 +10541,17 @@ generate_high_command_air = {
 	else_if = {
 		limit = {
 			has_country_flag = air_strategic_bombing_disabled
-			has_custom_air_strategic_bombing = yes
+			has_country_flag = has_custom_air_strategic_bombing
 		}
 
 		retire_air_strategic_bombing = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_airborne_disabled }
-			has_custom_air_airborne = no
+			NOT = {
+				has_country_flag = air_airborne_disabled
+				has_country_flag = has_custom_air_airborne
+			}
 		}
 
 		generate_generic_air_airborne = yes
@@ -10295,15 +10559,17 @@ generate_high_command_air = {
 	else_if = {
 		limit = {
 			has_country_flag = air_airborne_disabled
-			has_custom_air_airborne = yes
+			has_country_flag = has_custom_air_airborne
 		}
 
 		retire_air_airborne = yes
 	}
 	if = {
 		limit = {
-			NOT = { has_country_flag = air_air_combat_training_disabled }
-			has_custom_air_air_combat_training = no
+			NOT = {
+				has_country_flag = air_air_combat_training_disabled
+				has_country_flag = has_custom_air_air_combat_training
+			}
 		}
 
 		generate_generic_air_air_combat_training = yes
@@ -10311,7 +10577,7 @@ generate_high_command_air = {
 	else_if = {
 		limit = {
 			has_country_flag = air_air_combat_training_disabled
-			has_custom_air_air_combat_training = yes
+			has_country_flag = has_custom_air_air_combat_training
 		}
 
 		retire_air_air_combat_training = yes

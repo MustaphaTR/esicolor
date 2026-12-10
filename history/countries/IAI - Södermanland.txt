@@ -21,6 +21,9 @@ set_politics = {
 }
 
 recruit_character = IAI_per_albin_hansson
+recruit_character = IAI_bj_financial_expert
+set_country_flag = has_custom_financial_expert
+random_character = { limit = { is_character = IAI_bj_financial_expert } 141 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {
 	can_generate_female_aces = yes

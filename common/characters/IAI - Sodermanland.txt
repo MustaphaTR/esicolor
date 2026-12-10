@@ -1,16 +1,62 @@
 ﻿characters={
 	IAI_per_albin_hansson={
 		name=SWE_per_albin_hansson
-		portraits={
-			civilian={
-				large=GFX_portrait_SWE_per_albin_hansson
-			}
-		}
+		portraits={ civilian={ large=GFX_portrait_SWE_per_albin_hansson } }
+
 		country_leader={
 			traits={ SWE_solidified_mandate SWE_reluctant_towards_rearmament }
 			ideology=socialism
-			expire="1965.1.1.1"
-			id=-1
+		}
+	}
+
+	#Advisors
+	IAI_bj_financial_expert={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=SWE_ernst_wigforss
+			portraits={
+				civilian={
+					large=GFX_portrait_SWE_ernst_wigforss
+					small=GFX_portrait_SWE_ernst_wigforss_small
+				}
+			}
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAI_bj_financial_expert
+				traits={ financial_expert }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=1 }
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=SWE_ernst_wigforss
+			portraits={ civilian={ small=GFX_idea_generic_political_advisor_europe_3 } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAI_bj_financial_expert
+				traits={ financial_expert }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						141={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=1 }
+			}
 		}
 	}
 }

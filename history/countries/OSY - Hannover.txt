@@ -22,8 +22,10 @@ set_politics = {
 
 recruit_character = OSY_martin_bormann
 recruit_character = OSY_cc_navy_naval_air_defense
+set_country_flag = has_custom_navy_naval_air_defense
 random_character = { limit = { is_character = OSY_cc_navy_naval_air_defense } 59 = { add_to_array = { state_advisors = PREV } } }
 recruit_character = OSY_db_air_bomber_interception
+set_country_flag = has_custom_air_bomber_interception
 random_character = { limit = { is_character = OSY_db_air_bomber_interception } 59 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {

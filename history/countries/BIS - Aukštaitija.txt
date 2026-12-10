@@ -25,13 +25,16 @@ recruit_character = BIS_b_army_chief_defensive
 if = {
 	limit = { has_dlc = "No Step Back" }
 
+	set_country_flag = has_custom_air_chief_reform
 	random_character = { limit = { is_character = BIS_e_air_chief_reform } 815 = { add_to_array = { state_advisors = PREV } } }
 
 	else = {
+		set_country_flag = has_custom_army_chief_defensive
 		random_character = { limit = { is_character = BIS_b_army_chief_defensive } 815 = { add_to_array = { state_advisors = PREV } } }
 	}
 }
 recruit_character = BIS_ab_army_artillery
+set_country_flag = has_custom_army_artillery
 random_character = { limit = { is_character = BIS_ab_army_artillery } 815 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {
