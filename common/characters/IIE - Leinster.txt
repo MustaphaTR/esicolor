@@ -1,15 +1,52 @@
 ﻿characters={
 	IIE_eamon_de_valera={
 		name=IIE_eamon_de_valera
-		portraits={
-			civilian={
-				large=GFX_portrait_Eamon_de_Valera
-			}
-		}
+		portraits={ civilian={ large=GFX_portrait_Eamon_de_Valera } }
+
 		country_leader={
 			ideology=conservatism
-			expire="1938.1.1.1"
-			id=-1
+		}
+	}
+
+	#Advisors
+	IIE_bi_smooth_talking_charmer={
+		name=IRE_sean_ceallaigh
+		portraits={ civilian={ small=GFX_idea_generic_political_advisor_europe_1 } }
+
+		advisor={
+			slot=political_advisor
+			idea_token=IIE_bi_smooth_talking_charmer
+			traits={ smooth_talking_charmer }
+
+			available={
+				if={
+					limit={ has_global_flag=custom_advisors_only_core }
+
+					113={ is_core_of=ROOT }
+				}
+			}
+
+			ai_will_do={ factor=1 }
+		}
+	}
+	IIE_bm_captain_of_industry={
+		name=IRE_sean_lemass
+		portraits={ civilian={ small=GFX_idea_generic_political_advisor_europe_5 } }
+
+		advisor={
+			slot=political_advisor
+			idea_token=IIE_bm_captain_of_industry
+			traits={ captain_of_industry }
+
+			available={
+				if={
+					limit={ has_global_flag=custom_advisors_only_core }
+
+					113={ is_core_of=ROOT }
+				}
+			}
+
+			ai_will_do={ factor=1 }
 		}
 	}
 }

@@ -21,6 +21,12 @@ set_politics = {
 }
 
 recruit_character = IIE_eamon_de_valera
+recruit_character = IIE_bi_smooth_talking_charmer
+set_country_flag = has_custom_smooth_talking_charmer
+random_character = { limit = { is_character = IIE_bi_smooth_talking_charmer } 113 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = IIE_bm_captain_of_industry
+set_country_flag = has_custom_captain_of_industry
+random_character = { limit = { is_character = IIE_bm_captain_of_industry } 113 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {
 	can_generate_female_aces = yes
