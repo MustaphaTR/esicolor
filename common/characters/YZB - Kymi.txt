@@ -1,38 +1,79 @@
 characters={
-	YZB_otto_wille_kuusinen = {
-		instance = {
-			allowed = {
-				has_dlc = "Arms Against Tyranny"
-			}
+	YZB_otto_wille_kuusinen={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
 			name=FIN_otto_wille_kuusinen
 			portraits={
 				civilian={
-					large = GFX_portrait_FIN_otto_wille_kuusinen
-					small = GFX_portrait_FIN_otto_wille_kuusinen_small
+					large=GFX_portrait_FIN_otto_wille_kuusinen
+					small=GFX_portrait_FIN_otto_wille_kuusinen_small
 				}
 			}
+
 			country_leader={
-				traits = { comintern_workhorse }
+				traits={ comintern_workhorse }
 				ideology=stalinism
-				expire="1965.1.1.1"
-				id=-1
 			}
 		}
-		instance = {
-			allowed = {
-				NOT = { has_dlc = "Arms Against Tyranny" }
-			}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
 			name=FIN_otto_wille_kuusinen
+			portraits={ civilian={ large=GFX_portrait_europe_generic_5 } }
+
+			country_leader={
+				traits={ comintern_workhorse }
+				ideology=stalinism
+			}
+		}
+	}
+
+	#Advisors
+	YZB_a_military_theorist={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=FIN_akseli_anttila
 			portraits={
-				civilian={
-					large = "GFX_portrait_europe_generic_5"
+				army={
+					large=GFX_portrait_FIN_akseli_anttila
+					small=GFX_portrait_FIN_akseli_anttila_small
 				}
 			}
-			country_leader={
-				traits = { comintern_workhorse }
-				ideology=stalinism
-				expire="1965.1.1.1"
-				id=-1
+
+			advisor={
+				slot=theorist
+				idea_token=YZB_a_military_theorist
+				ledger=army
+				cost=100
+				traits={ military_theorist }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						928={ is_core_of=ROOT }
+					}
+				}
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=FIN_akseli_anttila
+			portraits={ army={ small=GFX_idea_generic_army_europe_4 } }
+
+			advisor={
+				slot=theorist
+				idea_token=YZB_a_military_theorist
+				ledger=army
+				cost=100
+				traits={ military_theorist }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						928={ is_core_of=ROOT }
+					}
+				}
 			}
 		}
 	}

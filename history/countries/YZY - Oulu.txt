@@ -21,6 +21,9 @@ set_politics = {
 }
 
 recruit_character = YZY_kyosti_kallio
+recruit_character = YZY_bc_silent_workhorse
+set_country_flag = has_custom_silent_workhorse
+random_character = { limit = { is_character = YZY_bc_silent_workhorse } 929 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {
 	can_generate_female_aces = yes

@@ -21,6 +21,15 @@ set_politics = {
 }
 
 recruit_character = IAY_vilho_annala
+recruit_character = IAY_ac_fascist_demagogue
+set_country_flag = has_custom_fascist_demagogue
+random_character = { limit = { is_character = IAY_ac_fascist_demagogue } 149 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = IAY_bb_propaganda_expert
+set_country_flag = has_custom_propaganda_expert
+random_character = { limit = { is_character = IAY_bb_propaganda_expert } 149 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = IAY_be_backroom_backstabber
+set_country_flag = has_custom_backroom_backstabber
+random_character = { limit = { is_character = IAY_be_backroom_backstabber } 149 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {
 	can_generate_female_aces = yes

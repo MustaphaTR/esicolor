@@ -12414,6 +12414,52 @@ adjust_named_advisor_traits = {
 			}
 		}
 	}
+	145 = {
+		for_each_scope_loop = {
+			array = state_advisors
+			if = { # Ernst von Born
+				limit = { has_trait = silent_workhorse }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = silent_workhorse
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = traditionalist_theorist
+				}
+			}
+		}
+	}
+	149 = {
+		for_each_scope_loop = {
+			array = state_advisors
+			if = { # Reino Ala-Kulju
+				limit = { has_trait = propaganda_expert }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = propaganda_expert
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = white_chaplain
+				}
+			}
+			if = { # Vilho Helanen
+				limit = { has_trait = backroom_backstabber }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = backroom_backstabber
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = maan_turva_headman
+				}
+			}
+		}
+	}
 	152 = {
 		for_each_scope_loop = {
 			array = state_advisors
@@ -13411,6 +13457,93 @@ adjust_named_advisor_traits = {
 				add_trait = {
 					slot = political_advisor
 					trait = NOR_aristocratic_industrialist
+				}
+			}
+		}
+	}
+	926 = {
+		for_each_scope_loop = {
+			array = state_advisors
+			if = { # Yrjö Leino
+				limit = { has_trait = communist_revolutionary }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = communist_revolutionary
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = FIN_communist_revolutionary_leino
+				}
+			}
+			if = { # Arvo Tuominen
+				limit = { has_trait = propaganda_expert }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = propaganda_expert
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = anti_soviet_socialist
+				}
+			}
+			if = { # Aarne Saarinen
+				limit = { has_trait = technocrat }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = technocrat
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = FIN_technocrat_saarinen
+				}
+			}
+		}
+	}
+	927 = {
+		for_each_scope_loop = {
+			array = state_advisors
+			if = { # Karl-August Fagerholm
+				limit = { has_trait = democratic_reformer }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = democratic_reformer
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = FIN_democratic_reformer_fagerholm
+				}
+			}
+			if = { # Miina Sillanpää
+				limit = { has_trait = popular_figurehead }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = popular_figurehead
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = FIN_champion_of_equality_sillanpaa
+				}
+			}
+		}
+	}
+	929 = {
+		for_each_scope_loop = {
+			array = state_advisors
+			if = { # Urho Kekkonen
+				limit = { has_trait = silent_workhorse }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = silent_workhorse
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = agrarian_nationalist
 				}
 			}
 		}

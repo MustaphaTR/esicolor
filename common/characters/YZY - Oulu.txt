@@ -1,16 +1,33 @@
 characters={
 	YZY_kyosti_kallio={
 		name=FIN_kyosti_kallio
-		portraits={
-			civilian={
-				large=GFX_portrait_FIN_kyosti_kallio
-			}
-		}
+		portraits={ civilian={ large=GFX_portrait_FIN_kyosti_kallio } }
+
 		country_leader={
 			traits={ anti_communist backed_by_political_coalition }
 			ideology=centrism
-			expire="1965.1.1.1"
-			id=-1
+		}
+	}
+
+	#Advisors
+	YZY_bc_silent_workhorse={
+		name=FIN_urho_kekkonen
+		portraits={ civilian={ small=GFX_portrait_FIN_urho_kekkonen_small } }
+
+		advisor={
+			slot=political_advisor
+			idea_token=YZY_bc_silent_workhorse
+			traits={ silent_workhorse }
+
+			available={
+				if={
+					limit={ has_global_flag=custom_advisors_only_core }
+
+					111={ is_core_of=ROOT }
+				}
+			}
+
+			ai_will_do={ factor=15 }
 		}
 	}
 }

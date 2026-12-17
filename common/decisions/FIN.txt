@@ -1,0 +1,214 @@
+democratic_on_the_rise = {
+	FIN_call_to_union_activism = {
+		icon = GFX_decision_generic_political_rally
+		priority = 50
+
+		ai_will_do = {
+			base = 2
+		}
+
+		visible = {
+			has_idea_with_trait = FIN_democratic_reformer_fagerholm
+		}
+		available = {
+			democratic < 0.9
+		}
+
+		cancel_if_not_visible = yes
+		fire_only_once = yes
+
+		cost = 15
+		days_remove = 30
+
+		modifier = {
+			stability_weekly = -0.005
+		}
+
+		remove_effect = {
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.1
+			}
+		}
+	}
+
+	FIN_gather_funds_for_womens_shelters = {
+		icon = GFX_decision_generic_fundraising
+		priority = 50
+
+		ai_will_do = {
+			base = 2
+		}
+
+		visible = {
+			has_idea_with_trait = FIN_champion_of_equality_sillanpaa
+		}
+		available = {
+			democratic < 0.9
+		}
+
+		cancel_if_not_visible = yes
+		fire_only_once = yes
+
+		cost = 45
+		days_remove = 7
+
+		modifier = {
+			consumer_goods_factor = -0.1
+		}
+
+		remove_effect = {
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.1
+			}
+		}
+	}
+}
+
+communism_on_the_rise = {
+	FIN_gather_popular_support = {
+		icon = GFX_decision_generic_civil_support
+		priority = 50
+
+		ai_will_do = {
+			base = 200
+		}
+
+		visible = {
+			has_idea_with_trait = FIN_communist_revolutionary_leino
+		}
+
+		cancel_if_not_visible = yes
+		fire_only_once = yes
+
+		cost = 70
+		days_remove = 30
+
+		remove_effect = {
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}
+			add_timed_idea = { idea = FIN_popular_support_for_the_revolution days = 365 }
+		}
+	}
+
+	FIN_crack_down_on_fascists = {
+		icon = GFX_decision_generic_police_action
+		priority = 50
+
+		ai_will_do = {
+			base = 0
+		}
+
+		visible = {
+			has_idea_with_trait = FIN_communist_revolutionary_leino
+		}
+		available = {
+			communism < 0.95
+		}
+
+		cancel_if_not_visible = yes
+		fire_only_once = yes
+
+		cost = 70
+		days_remove = 20
+
+		remove_effect = {
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = -0.05
+			}
+			add_timed_idea = { idea = FIN_imprisoned_right_wing_leaders days = 365 }
+		}
+	}
+
+	FIN_crack_down_on_the_military = {
+		icon = GFX_decision_generic_arrest
+		priority = 50
+
+		ai_will_do = {
+			base = 0
+		}
+
+		visible = {
+			has_idea_with_trait = FIN_communist_revolutionary_leino
+		}
+		available = {
+			communism < 0.9
+		}
+
+		cancel_if_not_visible = yes
+		fire_only_once = yes
+
+		cost = 70
+		days_remove = 20
+
+		remove_effect = {
+			add_popularity = {
+				ideology = communism
+				popularity = 0.1
+			}
+			add_timed_idea = { idea = FIN_low_army_morale days = 365 }
+		}
+	}
+
+	FIN_prepare_construction_workers_actions = {
+		icon = GFX_decision_generic_construction
+		priority = 50
+
+		ai_will_do = {
+			base = 4
+		}
+
+		visible = {
+			has_idea_with_trait = FIN_technocrat_saarinen
+		}
+
+		cancel_if_not_visible = yes
+		fire_only_once = yes
+
+		cost = 70
+		days_remove = 20
+
+		remove_effect = {
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}
+			add_timed_idea = { idea = FIN_commitment_from_construction_workers days = 365 }
+		}
+	}
+
+	FIN_align_the_trade_unions = {
+		icon = GFX_decision_generic_political_discourse
+		priority = 50
+
+		ai_will_do = {
+			base = 4
+		}
+
+		visible = {
+			has_idea_with_trait = FIN_technocrat_saarinen
+		}
+
+		cancel_if_not_visible = yes
+		fire_only_once = yes
+
+		cost = 70
+		days_remove = 20
+
+		remove_effect = {
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}
+			add_timed_idea = { idea = FIN_commitment_from_the_trade_unions days = 365 }
+		}
+	}
+}

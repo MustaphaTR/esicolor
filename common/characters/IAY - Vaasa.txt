@@ -1,38 +1,173 @@
 ﻿characters={
-	IAY_vilho_annala = {
-		instance = {
-			allowed = {
-				has_dlc = "Arms Against Tyranny"
-			}
+	IAY_vilho_annala={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
 			name=FIN_vilho_annala
 			portraits={
 				civilian={
-					large = GFX_portrait_FIN_vilho_annala
-					small = GFX_portrait_FIN_vilho_annala_small
+					large=GFX_portrait_FIN_vilho_annala
+					small=GFX_portrait_FIN_vilho_annala_small
 				}
 			}
+
 			country_leader={
-				traits = { economic_reformer }
+				traits={ economic_reformer }
 				ideology=fascism_ideology
-				expire="1965.1.1.1"
-				id=-1
 			}
 		}
-		instance = {
-			allowed = {
-				NOT = { has_dlc = "Arms Against Tyranny" }
-			}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
 			name=FIN_vilho_annala
-			portraits={
-				civilian={
-					large = "GFX_Portrait_Europe_Generic_land_5"
+			portraits={ civilian={ large=GFX_Portrait_Europe_Generic_land_5 } }
+
+			country_leader={
+				traits={ economic_reformer }
+				ideology=fascism_ideology
+			}
+		}
+	}
+
+	#Advisors
+	IAY_ac_fascist_demagogue={
+		name=FIN_paavo_susitaival
+		portraits={ civilian={ small=GFX_portrait_FIN_paavo_susitaival_civilian_small } }
+
+		advisor={
+			slot=political_advisor
+			idea_token=IAY_ac_fascist_demagogue
+			traits={ fascist_demagogue }
+
+			available={
+				if={
+					limit={ has_focus_tree=horn_of_africa_tree }
+
+					OR={
+						has_government=fascism
+						has_completed_focus=HOA_a_change_in_course
+					}
+				}
+				if={
+					limit={ has_global_flag=custom_advisors_only_core }
+
+					149={ is_core_of=ROOT }
 				}
 			}
-			country_leader={
-				traits = { economic_reformer }
-				ideology=fascism_ideology
-				expire="1965.1.1.1"
-				id=-1
+
+			ai_will_do={
+				factor=0
+
+				modifier={
+					has_country_flag=ai_go_fascism
+					NOT={ has_government=fascism }
+
+					add=30
+				}
+			}
+		}
+	}
+	IAY_bb_propaganda_expert={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=FIN_reino_ala_kulju
+			portraits={ civilian={ small=GFX_portrait_FIN_reino_ala_kulju_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAY_bb_propaganda_expert
+				traits={ propaganda_expert }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						149={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={
+					factor=1
+
+					modifier={
+						has_war_support > 0.4
+						has_war_support < 0.5
+
+						add=9
+					}
+				}
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=FIN_reino_ala_kulju
+			portraits={ civilian={ small=GFX_portrait_europe_generic_land_19_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAY_bb_propaganda_expert
+				traits={ propaganda_expert }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						149={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={
+					factor=1
+
+					modifier={
+						has_war_support > 0.4
+						has_war_support < 0.5
+
+						add=9
+					}
+				}
+			}
+		}
+	}
+	IAY_be_backroom_backstabber={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
+			name=FIN_vilho_helanen
+			portraits={ civilian={ small=GFX_portrait_FIN_vilho_helanen_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAY_be_backroom_backstabber
+				traits={ backroom_backstabber }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						149={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=5 }
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
+			name=FIN_vilho_helanen
+			portraits={ civilian={ small=GFX_Portrait_Europe_Generic_land_2_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=IAY_be_backroom_backstabber
+				traits={ backroom_backstabber }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						149={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=5 }
 			}
 		}
 	}

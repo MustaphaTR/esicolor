@@ -1,39 +1,98 @@
 characters={
-	YZF_vaino_tanner = {
-		instance = {
-			allowed = {
-				has_dlc = "Arms Against Tyranny"
-			}
+	YZF_vaino_tanner={
+		instance={
+			allowed={ has_dlc="Arms Against Tyranny" }
 			name=FIN_vaino_tanner
 			portraits={
 				civilian={
-					large = GFX_portrait_FIN_vaino_tanner
-					small = GFX_portrait_FIN_vaino_tanner_small
+					large=GFX_portrait_FIN_vaino_tanner
+					small=GFX_portrait_FIN_vaino_tanner_small
 				}
 			}
+
 			country_leader={
-				traits = { pragmatic_socialist }
+				traits={ pragmatic_socialist }
 				ideology=socialism
-				expire="1965.1.1.1"
-				id=-1
 			}
 		}
-		instance = {
-			allowed = {
-				NOT = { has_dlc = "Arms Against Tyranny" }
-			}
+		instance={
+			allowed={ NOT={ has_dlc="Arms Against Tyranny" } }
 			name=FIN_vaino_tanner
-			portraits={
-				civilian={
-					large = "GFX_Portrait_Europe_Generic_2"
-				}
-			}
+			portraits={ civilian={ large=GFX_Portrait_Europe_Generic_2 } }
+
 			country_leader={
-				traits = { pragmatic_socialist }
+				traits={ pragmatic_socialist }
 				ideology=socialism
-				expire="1965.1.1.1"
-				id=-1
 			}
 		}
+	}
+
+	#Advisors
+	YZF_ab_democratic_reformer={
+		name=FIN_karl_august_fagerholm
+		portraits={ civilian={ small=GFX_portrait_FIN_karl_august_fagerholm_small } }
+
+		advisor={
+			slot=political_advisor
+			idea_token=YZF_ab_democratic_reformer
+			traits={ democratic_reformer }
+
+			available={
+				if={
+					limit={ has_focus_tree=horn_of_africa_tree }
+
+					OR={
+						has_government=democratic
+						has_completed_focus=HOA_a_change_in_course
+					}
+				}
+				if={
+					limit={ has_global_flag=custom_advisors_only_core }
+
+					927={ is_core_of=ROOT }
+				}
+			}
+
+			ai_will_do={
+				factor=0
+
+				modifier={
+					has_country_flag=ai_go_democratic
+					NOT={ has_government=democratic }
+
+					add=30
+				}
+			}
+		}
+	}
+	YZF_ba_popular_figurehead={
+		name=FIN_miina_sillanpaa
+		portraits={ civilian={ small=GFX_portrait_FIN_miina_sillanpaa_small } }
+
+		advisor={
+			slot=political_advisor
+			idea_token=YZF_ba_popular_figurehead
+			traits={ popular_figurehead }
+
+			available={
+				if={
+					limit={ has_global_flag=custom_advisors_only_core }
+
+					927={ is_core_of=ROOT }
+				}
+			}
+
+			ai_will_do={
+				factor=1
+
+				modifier={
+					has_stability > 0.35
+					has_stability < 0.5
+
+					add=9
+				}
+			}
+		}
+		gender=female
 	}
 }

@@ -1,16 +1,53 @@
 ﻿characters={
 	III_pehr_evind_svinhufvud={
 		name=FIN_pehr_evind_svinhufvud
-		portraits={
-			civilian={
-				large=GFX_portrait_FIN_pehr_evind_svinhufvud
-			}
-		}
+		portraits={ civilian={ large=GFX_portrait_FIN_pehr_evind_svinhufvud } }
+
 		country_leader={
 			traits={ member_of_the_suojeluskunta conservative_nationalist }
 			ideology=moderatism
-			expire="1965.1.1.1"
-			id=-1
+		}
+	}
+	
+	#Advisors
+	III_bc_silent_workhorse={
+		name=FIN_antti_hackzell
+		portraits={ civilian={ small=GFX_portrait_FIN_antti_hackzell_small } }
+
+		advisor={
+			slot=political_advisor
+			idea_token=III_bc_silent_workhorse
+			traits={ silent_workhorse }
+
+			available={
+				if={
+					limit={ has_global_flag=custom_advisors_only_core }
+
+					111={ is_core_of=ROOT }
+				}
+			}
+
+			ai_will_do={ factor=15 }
+		}
+	}
+	III_bm_captain_of_industry={
+		name=FIN_ake_henrik_gartz
+		portraits={ civilian={ small=GFX_portrait_FIN_ake_henrik_gartz_small } }
+
+		advisor={
+			slot=political_advisor
+			idea_token=III_bm_captain_of_industry
+			traits={ captain_of_industry }
+
+			available={
+				if={
+					limit={ has_global_flag=custom_advisors_only_core }
+
+					111={ is_core_of=ROOT }
+				}
+			}
+
+			ai_will_do={ factor=1 }
 		}
 	}
 }

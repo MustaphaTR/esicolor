@@ -1,16 +1,54 @@
 ﻿characters={
 	JBT_prince_wolfgang_von_hesse={
 		name=FIN_prince_wolfgang_von_hesse
-		portraits={
-			civilian={
-				large=GFX_portrait_FIN_prince_wolfgang_von_hesse
-			}
-		}
+		portraits={ civilian={ large=GFX_portrait_FIN_prince_wolfgang_von_hesse } }
+
 		country_leader={
 			traits={ crown_prince_of_finland }
 			ideology=despotism
-			expire="1965.1.1.1"
-			id=-1
+		}
+	}
+
+	#Advisors
+	JBT_bc_silent_workhorse={
+		name=FIN_ernst_von_born
+		portraits={ civilian={ small=GFX_portrait_FIN_ernst_von_born_small } }
+
+		advisor={
+			slot=political_advisor
+			idea_token=JBT_bc_silent_workhorse
+			traits={ silent_workhorse }
+
+			available={
+				if={
+					limit={
+						has_focus_tree=horn_of_africa_tree
+						has_global_flag=custom_advisors_only # Adjusted trait gives access to ideology changing.
+					}
+
+					OR={
+						has_government=neutrality
+						has_completed_focus=HOA_a_change_in_course
+					}
+				}
+				if={
+					limit={ has_global_flag=custom_advisors_only_core }
+
+					145={ is_core_of=ROOT }
+				}
+			}
+
+			ai_will_do={
+				factor=15
+
+				modifier={
+					has_global_flag=custom_advisors_only
+					has_country_flag=ai_go_neutrality
+					NOT={ has_government=neutrality }
+
+					add=15
+				}
+			}
 		}
 	}
 }

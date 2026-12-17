@@ -21,6 +21,12 @@ set_politics = {
 }
 
 recruit_character = YZF_vaino_tanner
+recruit_character = YZF_ab_democratic_reformer
+set_country_flag = has_custom_democratic_reformer
+random_character = { limit = { is_character = YZF_ab_democratic_reformer } 927 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = YZF_ba_popular_figurehead
+set_country_flag = has_custom_popular_figurehead
+random_character = { limit = { is_character = YZF_ba_popular_figurehead } 927 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {
 	can_generate_female_aces = yes

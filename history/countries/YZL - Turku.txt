@@ -21,6 +21,15 @@ set_politics = {
 }
 
 recruit_character = YZL_aimo_aaltonen
+recruit_character = YZL_ad_communist_revolutionary
+set_country_flag = has_custom_communist_revolutionary
+random_character = { limit = { is_character = YZL_ad_communist_revolutionary } 926 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = YZL_bb_propaganda_expert
+set_country_flag = has_custom_propaganda_expert
+random_character = { limit = { is_character = YZL_bb_propaganda_expert } 926 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = YZL_bl_technocrat
+set_country_flag = has_custom_technocrat
+random_character = { limit = { is_character = YZL_bl_technocrat } 926 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {
 	can_generate_female_aces = yes

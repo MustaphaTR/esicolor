@@ -1,4 +1,68 @@
 ideas = {
+	country = {
+		# Used by decisions enabled by hiring specific advisors.
+		FIN_popular_support_for_the_revolution = {
+			picture = SPR_masters_of_our_own_fate
+
+			allowed = { always = no }
+			removal_cost = -1
+
+			modifier = {
+				attrition = -0.1
+				army_morale_factor = 0.1
+			}
+		}
+
+		FIN_imprisoned_right_wing_leaders = {
+			picture = generic_prisoner
+			allowed = { always = no }
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = -0.15
+				war_support_factor = -0.1
+			}
+		}
+
+		FIN_low_army_morale = {
+			picture = generic_army_problems
+			allowed = { always = no }
+
+			removal_cost = -1
+
+			modifier = {
+				army_morale_factor = -0.1
+				army_org_factor = -0.1
+			}
+		}
+
+		FIN_commitment_from_construction_workers = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+
+			removal_cost = -1
+
+			modifier = {
+				industry_free_repair_factor = 1
+				industry_repair_factor = 0.5
+				consumer_goods_factor = -0.1
+			}
+		}
+
+		FIN_commitment_from_the_trade_unions = {
+			picture = eng_spirit_of_the_industrial_revolution
+			allowed = { always = no }
+
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+	}
+
 	tank_manufacturer = {
 		designer = yes
 

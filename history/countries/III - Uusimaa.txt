@@ -21,6 +21,12 @@ set_politics = {
 }
 
 recruit_character = III_pehr_evind_svinhufvud
+recruit_character = III_bc_silent_workhorse
+set_country_flag = has_custom_silent_workhorse
+random_character = { limit = { is_character = III_bc_silent_workhorse } 111 = { add_to_array = { state_advisors = PREV } } }
+recruit_character = III_bm_captain_of_industry
+set_country_flag = has_custom_silent_workhorse
+random_character = { limit = { is_character = III_bm_captain_of_industry } 111 = { add_to_array = { state_advisors = PREV } } }
 
 set_rule = {
 	can_generate_female_aces = yes
