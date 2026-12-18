@@ -817,15 +817,15 @@ generate_generic_military_theorist = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_a_military_theorist
+				token_base = [TAG]_aa_military_theorist
 			}
 
 			add_advisor_role = {
-				character = [TAG]_a_military_theorist
+				character = [TAG]_aa_military_theorist
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_a_military_theorist
+					idea_token = [TAG]_aa_military_theorist
 					ledger = army
 					cost = 100
 					traits = { military_theorist }
@@ -842,22 +842,29 @@ retire_military_theorist = {
 			has_trait = military_theorist
 		}
 
-		retire = yes
+		if = {
+			limit = { is_character = IEB_aa_military_theorist }
+
+			remove_advisor_role = { slot = theorist }
+		}
+		else = {
+			retire = yes
+		}
 	}
 }
 generate_generic_mobile_warfare_expert = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_b_mobile_warfare_expert
+				token_base = [TAG]_ab_mobile_warfare_expert
 			}
 
 			add_advisor_role = {
-				character = [TAG]_b_mobile_warfare_expert
+				character = [TAG]_ab_mobile_warfare_expert
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_b_mobile_warfare_expert
+					idea_token = [TAG]_ab_mobile_warfare_expert
 					ledger = army
 					cost = 150
 					traits = { mobile_warfare_expert }
@@ -881,15 +888,15 @@ generate_generic_superior_firepower_expert = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_c_superior_firepower_expert
+				token_base = [TAG]_ac_superior_firepower_expert
 			}
 
 			add_advisor_role = {
-				character = [TAG]_c_superior_firepower_expert
+				character = [TAG]_ac_superior_firepower_expert
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_c_superior_firepower_expert
+					idea_token = [TAG]_ac_superior_firepower_expert
 					ledger = army
 					cost = 150
 					traits = { superior_firepower_expert }
@@ -913,15 +920,15 @@ generate_generic_grand_battle_plan_expert = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_d_grand_battle_plan_expert
+				token_base = [TAG]_ad_grand_battle_plan_expert
 			}
 
 			add_advisor_role = {
-				character = [TAG]_d_grand_battle_plan_expert
+				character = [TAG]_ad_grand_battle_plan_expert
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_d_grand_battle_plan_expert
+					idea_token = [TAG]_ad_grand_battle_plan_expert
 					ledger = army
 					cost = 150
 					traits = { grand_battle_plan_expert }
@@ -945,15 +952,15 @@ generate_generic_mass_assault_expert = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_e_mass_assault_expert
+				token_base = [TAG]_ae_mass_assault_expert
 			}
 
 			add_advisor_role = {
-				character = [TAG]_e_mass_assault_expert
+				character = [TAG]_ae_mass_assault_expert
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_e_mass_assault_expert
+					idea_token = [TAG]_ae_mass_assault_expert
 					ledger = army
 					cost = 150
 					traits = { mass_assault_expert }
@@ -978,15 +985,15 @@ generate_generic_naval_theorist = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_f_naval_theorist
+				token_base = [TAG]_ba_naval_theorist
 			}
 
 			add_advisor_role = {
-				character = [TAG]_f_naval_theorist
+				character = [TAG]_ba_naval_theorist
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_f_naval_theorist
+					idea_token = [TAG]_ba_naval_theorist
 					ledger = navy
 					cost = 100
 					traits = { naval_theorist }
@@ -1010,15 +1017,15 @@ generate_generic_naval_aviation_pioneer = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_g_naval_aviation_pioneer
+				token_base = [TAG]_bb_naval_aviation_pioneer
 			}
 
 			add_advisor_role = {
-				character = [TAG]_g_naval_aviation_pioneer
+				character = [TAG]_bb_naval_aviation_pioneer
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_g_naval_aviation_pioneer
+					idea_token = [TAG]_bb_naval_aviation_pioneer
 					ledger = navy
 					cost = 150
 					traits = { naval_aviation_pioneer }
@@ -1042,15 +1049,15 @@ generate_generic_grand_fleet_proponent = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_h_grand_fleet_proponent
+				token_base = [TAG]_bc_grand_fleet_proponent
 			}
 
 			add_advisor_role = {
-				character = [TAG]_h_grand_fleet_proponent
+				character = [TAG]_bc_grand_fleet_proponent
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_h_grand_fleet_proponent
+					idea_token = [TAG]_bc_grand_fleet_proponent
 					ledger = navy
 					cost = 150
 					traits = { grand_fleet_proponent }
@@ -1074,15 +1081,15 @@ generate_generic_submarine_specialist = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_i_submarine_specialist
+				token_base = [TAG]_bd_submarine_specialist
 			}
 
 			add_advisor_role = {
-				character = [TAG]_i_submarine_specialist
+				character = [TAG]_bd_submarine_specialist
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_i_submarine_specialist
+					idea_token = [TAG]_bd_submarine_specialist
 					ledger = navy
 					cost = 150
 					traits = { submarine_specialist }
@@ -1107,15 +1114,15 @@ generate_generic_air_warfare_theorist = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_j_air_warfare_theorist
+				token_base = [TAG]_ca_air_warfare_theorist
 			}
 
 			add_advisor_role = {
-				character = [TAG]_j_air_warfare_theorist
+				character = [TAG]_ca_air_warfare_theorist
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_j_air_warfare_theorist
+					idea_token = [TAG]_ca_air_warfare_theorist
 					ledger = air
 					cost = 100
 					traits = { air_warfare_theorist }
@@ -1133,7 +1140,7 @@ retire_air_warfare_theorist = {
 		}
 
 		if = {
-			limit = { is_character = ABF_j_air_warfare_theorist }
+			limit = { is_character = ABF_ca_air_warfare_theorist }
 
 			remove_advisor_role = { slot = theorist }
 		}
@@ -1146,15 +1153,15 @@ generate_generic_victory_through_airpower = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_k_victory_through_airpower
+				token_base = [TAG]_cb_victory_through_airpower
 			}
 
 			add_advisor_role = {
-				character = [TAG]_k_victory_through_airpower
+				character = [TAG]_cb_victory_through_airpower
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_k_victory_through_airpower
+					idea_token = [TAG]_cb_victory_through_airpower
 					ledger = air
 					cost = 150
 					traits = { victory_through_airpower }
@@ -1178,15 +1185,15 @@ generate_generic_close_air_support_proponent = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_l_close_air_support_proponent
+				token_base = [TAG]_cc_close_air_support_proponent
 			}
 
 			add_advisor_role = {
-				character = [TAG]_l_close_air_support_proponent
+				character = [TAG]_cc_close_air_support_proponent
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_l_close_air_support_proponent
+					idea_token = [TAG]_cc_close_air_support_proponent
 					ledger = air
 					cost = 150
 					traits = { close_air_support_proponent }
@@ -1210,15 +1217,15 @@ generate_generic_assault_avaition = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_m_assault_avaition
+				token_base = [TAG]_cd_assault_avaition
 			}
 
 			add_advisor_role = {
-				character = [TAG]_m_assault_avaition
+				character = [TAG]_cd_assault_avaition
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_m_assault_avaition
+					idea_token = [TAG]_cd_assault_avaition
 					ledger = air
 					cost = 150
 					traits = { assault_avaition }
@@ -1243,15 +1250,15 @@ generate_generic_nuclear_scientist = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_n_nuclear_scientist
+				token_base = [TAG]_da_nuclear_scientist
 			}
 
 			add_advisor_role = {
-				character = [TAG]_n_nuclear_scientist
+				character = [TAG]_da_nuclear_scientist
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_n_nuclear_scientist
+					idea_token = [TAG]_da_nuclear_scientist
 					ledger = army
 					cost = 100
 					research_bonus = {
@@ -1278,15 +1285,15 @@ generate_generic_rocket_scientist = {
 	meta_effect = {
 		text = {
 			generate_character = {
-				token_base = [TAG]_o_rocket_scientist
+				token_base = [TAG]_db_rocket_scientist
 			}
 
 			add_advisor_role = {
-				character = [TAG]_o_rocket_scientist
+				character = [TAG]_db_rocket_scientist
 
 				advisor = {
 					slot = theorist
-					idea_token = [TAG]_o_rocket_scientist
+					idea_token = [TAG]_db_rocket_scientist
 					ledger = air
 					cost = 100
 					research_bonus = {
@@ -1587,7 +1594,14 @@ retire_army_chief_entrenchment = {
 			}
 		}
 
-		retire = yes
+		if = {
+			limit = { is_character = IEB_aa_military_theorist }
+
+			remove_advisor_role = { slot = high_command }
+		}
+		else = {
+			retire = yes
+		}
 	}
 }
 generate_generic_army_chief_reform = {
