@@ -1,7 +1,7 @@
 characters={
-	NZF_cristanto_evangelista = {
-		instance = {
-			allowed = { has_dlc = "No Compromise, No Surrender" }
+	NZF_cristanto_evangelista={
+		instance={
+			allowed={ has_dlc="No Compromise, No Surrender" }
 			name=PHI_cristanto_evangelista
 			portraits={
 				civilian={
@@ -15,8 +15,8 @@ characters={
 				ideology=marxism
 			}
 		}
-		instance = {
-			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+		instance={
+			allowed={ NOT={ has_dlc="No Compromise, No Surrender" } }
 			name=PHI_cristanto_evangelista
 			portraits={ civilian={ large=GFX_Portrait_Asia_Generic_1 } }
 
@@ -28,24 +28,48 @@ characters={
 	}
 
 	#Advisors
-	NZF_u_coconut_scientist={
-		name=PHI_vicente_lava
-		portraits={ civilian={ small=GFX_portrait_PHI_vicente_lava_small } }
+	NZF_bl_coconut_scientist={
+		instance={
+			allowed={ has_dlc="No Compromise, No Surrender" }
+			name=PHI_vicente_lava
+			portraits={ civilian={ small=GFX_portrait_PHI_vicente_lava_small } }
 
-		advisor={
-			slot=political_advisor
-			idea_token=NZF_u_coconut_scientist
-			traits={ PHI_coconut_scientist }
+			advisor={
+				slot=political_advisor
+				idea_token=NZF_bl_coconut_scientist
+				traits={ PHI_coconut_scientist }
 
-			available={
-				if={
-					limit={ has_global_flag=custom_advisors_only_core }
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
 
-					1027={ is_core_of=ROOT }
+						1027={ is_core_of=ROOT }
+					}
 				}
-			}
 
-			ai_will_do={ factor=1 }
+				ai_will_do={ factor=1 }
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="No Compromise, No Surrender" } }
+			name=PHI_vicente_lava
+			portraits={ civilian={ small=GFX_Portrait_Asia_Generic_fascism_small } }
+
+			advisor={
+				slot=political_advisor
+				idea_token=NZF_bl_coconut_scientist
+				traits={ PHI_coconut_scientist }
+
+				available={
+					if={
+						limit={ has_global_flag=custom_advisors_only_core }
+
+						1027={ is_core_of=ROOT }
+					}
+				}
+
+				ai_will_do={ factor=1 }
+			}
 		}
 	}
 }

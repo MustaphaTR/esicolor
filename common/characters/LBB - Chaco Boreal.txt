@@ -35,7 +35,7 @@ characters={
 		instance={
 			allowed={ NOT={ has_dlc="Trial of Allegiance" } }
 			name=PAR_damian_bruyn
-			portraits={ civilian={ small=GFX_idea_generic_political_advisor_europe_6 } }
+			portraits={ civilian={ small=GFX_portrait_south_america_generic_8_small } }
 
 			advisor={
 				slot=political_advisor
@@ -44,7 +44,7 @@ characters={
 
 				available={
 					if={
-						limit={ has_global_flag=GFX_portrait_south_america_generic_8_small }
+						limit={ has_global_flag=custom_advisors_only_core }
 
 						688={ is_core_of=ROOT }
 					}
