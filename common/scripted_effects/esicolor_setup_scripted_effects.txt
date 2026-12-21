@@ -12383,6 +12383,18 @@ adjust_named_advisor_traits = {
 					trait = SWE_minister_of_defense
 				}
 			}
+			if = { # Arne Beurling
+				limit = { has_trait = code_breaker }
+
+				remove_trait = {
+					slot = political_advisor
+					trait = code_breaker
+				}
+				add_trait = {
+					slot = political_advisor
+					trait = mastermind_code_cracker
+				}
+			}
 		}
 	}
 	143 = {
