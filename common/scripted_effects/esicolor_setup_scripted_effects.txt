@@ -12201,23 +12201,6 @@ adjust_named_advisor_traits = {
 			}
 		}
 	}
-	83 = {
-		for_each_scope_loop = {
-			array = state_advisors
-			if = { # Iuliu Maniu
-				limit = { has_trait = democratic_reformer }
-
-				remove_trait = {
-					slot = political_advisor
-					trait = democratic_reformer
-				}
-				add_trait = {
-					slot = political_advisor
-					trait = ROM_sphinx
-				}
-			}
-		}
-	}
 	87 = {
 		for_each_scope_loop = {
 			array = state_advisors
@@ -15205,6 +15188,7 @@ clear_leader_traits = {
 	if = { limit = { has_country_leader_with_trait = AST_revolutionary_equalist } remove_country_leader_trait = AST_revolutionary_equalist }
 	if = { limit = { has_country_leader_with_trait = KAL_hier_to_the_oirat_realm } remove_country_leader_trait = KAL_hier_to_the_oirat_realm }
 	if = { limit = { has_country_leader_with_trait = married_to_latvia } remove_country_leader_trait = married_to_latvia }
+	if = { limit = { has_country_leader_with_trait = agrarian_nationalist } remove_country_leader_trait = agrarian_nationalist }
 	if = { limit = { has_country_leader_with_trait = camarilla_leader } remove_country_leader_trait = camarilla_leader }
 	if = { limit = { has_country_leader_with_trait = ROM_opportunistic } remove_country_leader_trait = ROM_opportunistic }
 	if = { limit = { has_country_leader_with_trait = ROM_socialist_doctor } remove_country_leader_trait = ROM_socialist_doctor }

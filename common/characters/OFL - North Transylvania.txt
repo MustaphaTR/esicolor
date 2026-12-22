@@ -1,0 +1,29 @@
+characters={
+	OFL_iuliu_maniu={
+		instance={
+			allowed={ has_dlc="To The Bitter End" }
+			name=ROM_iuliu_maniu
+			portraits={
+				civilian={
+					large=GFX_portrait_ROM_iuliu_maniu
+					large=GFX_idea_ROM_iuliu_maniu
+				}
+			}
+
+			country_leader={
+				traits={ agrarian_nationalist }
+				ideology=conservatism
+			}
+		}
+		instance={
+			allowed={ NOT={ has_dlc="To The Bitter End" } }
+			name=ROM_iuliu_maniu
+			portraits={ civilian={ large=GFX_portrait_europe_generic_6 } }
+
+			country_leader={
+				traits={ agrarian_nationalist }
+				ideology=conservatism
+			}
+		}
+	}
+}
