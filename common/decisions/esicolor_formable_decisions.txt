@@ -9539,6 +9539,11 @@ esicolor_formables = {
 				limit = { has_country_leader = { character = IIF_benito_mussolini ruling_only = yes } }
 
 				set_cosmetic_tag = ITA_UNITED_MUSSOLINI
+			}
+			else_if = {
+				limit = { has_country_leader = { character = OOZ_papa_pio_xi ruling_only = yes } }
+
+				set_cosmetic_tag = ITA_UNITED_POPE
 
 				else = {
 					set_cosmetic_tag = ITA_UNITED

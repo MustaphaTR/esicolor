@@ -3134,8 +3134,32 @@ defined_text = {
 defined_text = {
 	name = GetIdeologyDef_ITA_CENTRAL
 	text = {
-		trigger = { has_country_leader = { character = OOZ_papa_pio_xi ruling_only = yes } }
+		trigger = {
+			has_government = neutrality
+			has_country_leader = { character = OOZ_papa_pio_xi ruling_only = yes }
+		}
 		localization_key = ITA_CENTRAL_POPE_neutrality_DEF
+	}
+	text = {
+		trigger = {
+			has_government = democratic
+			has_country_leader = { character = OOZ_papa_pio_xi ruling_only = yes }
+		}
+		localization_key = ITA_CENTRAL_POPE_democratic_DEF
+	}
+	text = {
+		trigger = {
+			has_government = fascism
+			has_country_leader = { character = OOZ_papa_pio_xi ruling_only = yes }
+		}
+		localization_key = ITA_CENTRAL_POPE_fascism_DEF
+	}
+	text = {
+		trigger = {
+			has_government = communism
+			has_country_leader = { character = OOZ_papa_pio_xi ruling_only = yes }
+		}
+		localization_key = ITA_CENTRAL_POPE_communism_DEF
 	}
 	text = {
 		trigger = {
@@ -3208,6 +3232,34 @@ defined_text = {
 	text = {
 		trigger = { has_country_leader = { character = IIF_benito_mussolini ruling_only = yes } }
 		localization_key = ITA_UNITED_MUSSOLINI_fascism_DEF
+	}
+	text = {
+		trigger = {
+			has_government = neutrality
+			has_country_leader = { character = OOZ_papa_pio_xi ruling_only = yes }
+		}
+		localization_key = ITA_UNITED_POPE_neutrality_DEF
+	}
+	text = {
+		trigger = {
+			has_government = democratic
+			has_country_leader = { character = OOZ_papa_pio_xi ruling_only = yes }
+		}
+		localization_key = ITA_UNITED_POPE_democratic_DEF
+	}
+	text = {
+		trigger = {
+			has_government = fascism
+			has_country_leader = { character = OOZ_papa_pio_xi ruling_only = yes }
+		}
+		localization_key = ITA_UNITED_POPE_fascism_DEF
+	}
+	text = {
+		trigger = {
+			has_government = communism
+			has_country_leader = { character = OOZ_papa_pio_xi ruling_only = yes }
+		}
+		localization_key = ITA_UNITED_POPE_communism_DEF
 	}
 	text = {
 		trigger = { has_government = neutrality }
